@@ -1,0 +1,1411 @@
+{
+ "schema": 1,
+ "globalCues": [
+  "Imagine a string pulling your chest up — all day, not just in exercises.",
+  "Weight: 70% through heels, 20% big toes, 10% little toes."
+ ],
+ "equipment": {
+  "mat": "Mat",
+  "band": "Resistance band (loop)",
+  "longband": "Long band + anchor point",
+  "roller": "Foam roller",
+  "weight": "Light weight / dumbbell",
+  "kettlebell": "Kettlebell",
+  "bench": "Bench or sturdy chair",
+  "step": "Step or stair",
+  "box": "Box or chair to sit to",
+  "wall": "Wall",
+  "mirror": "Mirror",
+  "towel": "Towel or cushion"
+ },
+ "exercises": [
+  {
+   "id": "m-puppy",
+   "name": "Puppy pose — middle and sides",
+   "slot": "M",
+   "level": null,
+   "unilateral": false,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "holdSec": [
+     20,
+     30
+    ],
+    "positions": [
+     "middle",
+     "left",
+     "right"
+    ],
+    "text": "Hold middle, then walk hands left, then right — 20–30 s each, 2 rounds"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "m-hipflexor",
+   "name": "Half-kneeling hip flexor stretch",
+   "slot": "M",
+   "level": null,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "holdSec": [
+     20,
+     30
+    ],
+    "text": "2 × 20–30 s each side"
+   },
+   "equipment": [
+    "mat",
+    [
+     "roller",
+     "towel"
+    ]
+   ],
+   "cues": [
+    {
+     "text": "Tuck bum under.",
+     "kind": "physio"
+    },
+    {
+     "text": "Roller or towel under the shin and push into it.",
+     "kind": "physio"
+    },
+    {
+     "text": "Don't arch your back.",
+     "kind": "physio"
+    },
+    {
+     "text": "Reach up.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "m-addrock",
+   "name": "Adductor rock-back",
+   "aka": "Four-point kneeling squat",
+   "slot": "M",
+   "level": null,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 slow rocks each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [
+    {
+     "text": "Rock back and forth.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "m-9090",
+   "name": "90/90 hip drill with small weight",
+   "slot": "M",
+   "level": null,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 1,
+    "reps": [
+     5,
+     5
+    ],
+    "text": "5 each side"
+   },
+   "drawBoost": {
+    "ifNotSeenInSessions": 2,
+    "weight": 3,
+    "why": "Physio: every other day"
+   },
+   "equipment": [
+    "mat",
+    "weight"
+   ],
+   "cues": [
+    {
+     "text": "Reach the weight out.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "m-latrock",
+   "name": "Lat rocks on the roller",
+   "slot": "M",
+   "level": null,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 rocks each side"
+   },
+   "equipment": [
+    "mat",
+    "roller"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "m-thread",
+   "name": "Thread the needle with the roller",
+   "slot": "M",
+   "level": null,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat",
+    "roller"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-breathing",
+   "name": "Core retraining breathing",
+   "slot": "A",
+   "level": 1,
+   "unilateral": false,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 slow breaths"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [
+    {
+     "text": "Hands on ribs to feel rib position.",
+     "kind": "physio"
+    },
+    {
+     "text": "Ribs wide — \"think breathe in and hold it\".",
+     "kind": "physio"
+    },
+    {
+     "text": "Hip bones together.",
+     "kind": "physio"
+    },
+    {
+     "text": "\"Keep the circle open\".",
+     "kind": "physio"
+    },
+    {
+     "text": "\"Just do it less\".",
+     "kind": "physio"
+    },
+    {
+     "text": "Neck neutral (or on a pillow).",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-heelslide",
+   "name": "Heel slides",
+   "slot": "A",
+   "level": 1,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 slow slides each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-fallout",
+   "name": "Bent-knee fallouts",
+   "slot": "A",
+   "level": 1,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-bklift",
+   "name": "Bent-knee leg lift",
+   "slot": "A",
+   "level": 2,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [
+    {
+     "text": "Hands on ribs to feel rib position.",
+     "kind": "physio"
+    },
+    {
+     "text": "Ribs wide — \"think breathe in and hold it\".",
+     "kind": "physio"
+    },
+    {
+     "text": "Hip bones together.",
+     "kind": "physio"
+    },
+    {
+     "text": "\"Keep the circle open\".",
+     "kind": "physio"
+    },
+    {
+     "text": "\"Just do it less\".",
+     "kind": "physio"
+    },
+    {
+     "text": "Neck neutral (or on a pillow).",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-deadbug-legs",
+   "name": "Dead bug (legs only)",
+   "slot": "A",
+   "level": 2,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-curlup",
+   "name": "Curl-up with deep-core draw-in",
+   "slot": "A",
+   "level": 2,
+   "unilateral": false,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "holdSec": [
+     5,
+     5
+    ],
+    "text": "Draw in first, then 2 × 8–10 curl-ups with a 5 s hold"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-legext",
+   "name": "Leg extension",
+   "slot": "A",
+   "level": 3,
+   "unilateral": true,
+   "source": "physio",
+   "progressionOf": "a-bklift",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [
+    {
+     "text": "Ribs wide — \"think breathe in and hold it\".",
+     "kind": "physio"
+    },
+    {
+     "text": "Hip bones together.",
+     "kind": "physio"
+    },
+    {
+     "text": "\"Keep the circle open\".",
+     "kind": "physio"
+    },
+    {
+     "text": "\"Just do it less\".",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-toetap-overhead",
+   "name": "Bent-knee toe tap with weighted arms overhead",
+   "slot": "A",
+   "level": 3,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat",
+    "weight"
+   ],
+   "cues": [
+    {
+     "text": "Ribs wide — \"think breathe in and hold it\".",
+     "kind": "physio"
+    },
+    {
+     "text": "Hip bones together.",
+     "kind": "physio"
+    },
+    {
+     "text": "\"Just do it less\".",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-plank",
+   "name": "Plank",
+   "slot": "A",
+   "level": 3,
+   "unilateral": false,
+   "source": "physio",
+   "dose": {
+    "rounds": 2,
+    "holdSec": [
+     20,
+     30
+    ],
+    "text": "2 × 20–30 s"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [
+    {
+     "text": "Shift weight over shoulders.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-deadbug",
+   "name": "Full dead bug",
+   "slot": "A",
+   "level": 3,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-birddog",
+   "name": "Bird dog",
+   "slot": "A",
+   "level": 3,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-overhead-bench",
+   "name": "Overhead reach on the bench, 5 kg",
+   "slot": "A",
+   "level": 4,
+   "unilateral": false,
+   "source": "physio",
+   "dose": {
+    "rounds": 3,
+    "reps": [
+     8,
+     8
+    ],
+    "text": "3 × 8"
+   },
+   "equipment": [
+    "bench",
+    "weight"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-deadbug-weighted",
+   "name": "Weighted dead bug",
+   "slot": "A",
+   "level": 4,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat",
+    "weight"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-bear",
+   "name": "Bear hold",
+   "slot": "A",
+   "level": 4,
+   "unilateral": false,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "holdSec": [
+     20,
+     30
+    ],
+    "text": "2 × 20–30 s"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "a-pallof",
+   "name": "Banded Pallof press",
+   "slot": "A",
+   "level": 4,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side (band anchored to your side)"
+   },
+   "equipment": [
+    "longband"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-add-lying",
+   "name": "Lying adductor band pull-ins",
+   "slot": "B",
+   "level": 1,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 3,
+    "reps": [
+     8,
+     8
+    ],
+    "holdSec": [
+     3,
+     3
+    ],
+    "text": "3 × 8 each side, 3 s hold"
+   },
+   "equipment": [
+    "mat",
+    "longband"
+   ],
+   "cues": [
+    {
+     "text": "Heel to heel, hold 3 s.",
+     "kind": "physio"
+    },
+    {
+     "text": "You have to feel the muscle belly.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-abduction",
+   "name": "Side-lying hip abduction",
+   "slot": "B",
+   "level": 1,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [
+    {
+     "text": "Roll the top hip slightly forward.",
+     "kind": "own"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-clam",
+   "name": "Clamshell",
+   "slot": "B",
+   "level": 1,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-add-standing",
+   "name": "Standing adductor band pull-ins",
+   "slot": "B",
+   "level": 2,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 3,
+    "reps": [
+     8,
+     8
+    ],
+    "holdSec": [
+     3,
+     3
+    ],
+    "text": "3 × 8 each side, 3 s hold"
+   },
+   "equipment": [
+    "longband"
+   ],
+   "progressionNote": "Bands progress yellow → red → green.",
+   "cues": [
+    {
+     "text": "Heel to heel, hold 3 s.",
+     "kind": "physio"
+    },
+    {
+     "text": "You have to feel the muscle belly.",
+     "kind": "physio"
+    },
+    {
+     "text": "Bands progress yellow → red → green.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-toetaps",
+   "name": "Banded toe taps",
+   "slot": "B",
+   "level": 2,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 3,
+    "reps": [
+     8,
+     8
+    ],
+    "text": "3 × 8 each side"
+   },
+   "equipment": [
+    "band"
+   ],
+   "cues": [
+    {
+     "text": "Must feel bum.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-clam-banded",
+   "name": "Banded clamshell",
+   "slot": "B",
+   "level": 2,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat",
+    "band"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-sideplank-knees",
+   "name": "Side plank from knees",
+   "slot": "B",
+   "level": 2,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "holdSec": [
+     20,
+     30
+    ],
+    "text": "2 × 20–30 s each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-copenhagen-bent",
+   "name": "Copenhagen plank, bent knee",
+   "slot": "B",
+   "level": 3,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 1,
+    "reps": [
+     5,
+     8
+    ],
+    "text": "5–8 reps each side: fast up, 3 s down, 2 s hold"
+   },
+   "equipment": [
+    "mat",
+    "bench"
+   ],
+   "cues": [
+    {
+     "text": "Fast up, 3 s down, 2 s hold.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-sideplank",
+   "name": "Full side plank",
+   "slot": "B",
+   "level": 3,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "holdSec": [
+     20,
+     30
+    ],
+    "text": "2 × 20–30 s each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-slbridge",
+   "name": "Single-leg bridge",
+   "slot": "B",
+   "level": 3,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [
+    {
+     "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
+     "kind": "own"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-sideplank-lift",
+   "name": "Side plank with top-leg lift",
+   "slot": "B",
+   "level": 4,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     6,
+     8
+    ],
+    "text": "2 × 6–8 lifts each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-slbridge-march",
+   "name": "Single-leg bridge with march",
+   "slot": "B",
+   "level": 4,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 marches each side"
+   },
+   "equipment": [
+    "mat"
+   ],
+   "cues": [
+    {
+     "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
+     "kind": "own"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "b-copenhagen-long",
+   "name": "Long-lever Copenhagen",
+   "slot": "B",
+   "level": 4,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 1,
+    "reps": [
+     5,
+     8
+    ],
+    "text": "5–8 reps each side: fast up, 3 s down, 2 s hold"
+   },
+   "equipment": [
+    "mat",
+    "bench"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": "Only once your physio OKs it."
+  },
+  {
+   "id": "c-slstand",
+   "name": "Single-leg stand at a mirror",
+   "slot": "C",
+   "level": 1,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "holdSec": [
+     30,
+     30
+    ],
+    "text": "2 × 30 s each side — pelvis level"
+   },
+   "equipment": [
+    "mirror"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-splitshift",
+   "name": "Split-stance weight shifts",
+   "slot": "C",
+   "level": 1,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-stepup-low",
+   "name": "Low step-up",
+   "slot": "C",
+   "level": 1,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "step"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-curtsy-wall",
+   "name": "Curtsy lunge using the wall",
+   "slot": "C",
+   "level": 2,
+   "unilateral": true,
+   "source": "physio",
+   "dose": {
+    "rounds": 1,
+    "reps": [
+     5,
+     5
+    ],
+    "text": "5 each side"
+   },
+   "equipment": [
+    "wall"
+   ],
+   "cues": [
+    {
+     "text": "Step back.",
+     "kind": "physio"
+    },
+    {
+     "text": "Push hip out to the side.",
+     "kind": "physio"
+    },
+    {
+     "text": "Lunge, with hands sliding up the wall as in child's pose.",
+     "kind": "physio"
+    },
+    {
+     "text": "Chest stays open.",
+     "kind": "physio",
+     "emphasis": true
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-stepup-high",
+   "name": "Higher step-up with 3 s lowering",
+   "slot": "C",
+   "level": 2,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side, 3 s down"
+   },
+   "equipment": [
+    "step"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-rdl-supported",
+   "name": "Supported single-leg RDL",
+   "slot": "C",
+   "level": 2,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side, fingertips on wall or chair"
+   },
+   "equipment": [
+    [
+     "wall",
+     "bench"
+    ]
+   ],
+   "cues": [
+    {
+     "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
+     "kind": "own"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-march-banded",
+   "name": "Standing banded march",
+   "slot": "C",
+   "level": 2,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "band"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-slsquat-box",
+   "name": "Single-leg squat to box",
+   "slot": "C",
+   "level": 3,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     6,
+     8
+    ],
+    "text": "2 × 6–8 each side"
+   },
+   "equipment": [
+    "box"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-revlunge",
+   "name": "Slow reverse lunge",
+   "slot": "C",
+   "level": 3,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side, slow"
+   },
+   "equipment": [],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-latstep",
+   "name": "Lateral step-down",
+   "slot": "C",
+   "level": 3,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     10
+    ],
+    "text": "2 × 8–10 each side"
+   },
+   "equipment": [
+    "step"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-rdl-kb",
+   "name": "Single-leg RDL with kettlebell",
+   "slot": "C",
+   "level": 4,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     8
+    ],
+    "text": "2 × 8 each side"
+   },
+   "equipment": [
+    "kettlebell"
+   ],
+   "cues": [
+    {
+     "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
+     "kind": "own"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-bulgarian",
+   "name": "Bulgarian split squat",
+   "slot": "C",
+   "level": 4,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     6,
+     8
+    ],
+    "text": "2 × 6–8 each side"
+   },
+   "equipment": [
+    "bench"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "c-latstep-high",
+   "name": "Higher lateral step-down",
+   "slot": "C",
+   "level": 4,
+   "unilateral": true,
+   "source": "added",
+   "dose": {
+    "rounds": 2,
+    "reps": [
+     8,
+     8
+    ],
+    "text": "2 × 8 each side, higher step"
+   },
+   "equipment": [
+    "step"
+   ],
+   "cues": [],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  },
+  {
+   "id": "x-tyi",
+   "name": "Ts, Ys, Is with 3 kg",
+   "slot": "extra",
+   "level": null,
+   "unilateral": false,
+   "source": "physio",
+   "dose": {
+    "rounds": 3,
+    "reps": [
+     15,
+     15
+    ],
+    "text": "5 T + 5 Y + 5 I, × 3 rounds"
+   },
+   "equipment": [
+    "weight",
+    "bench"
+   ],
+   "cues": [
+    {
+     "text": "Slight chin tuck.",
+     "kind": "physio"
+    },
+    {
+     "text": "Lengthen at the shoulder.",
+     "kind": "physio"
+    }
+   ],
+   "cueSources": [],
+   "video": null,
+   "diagram": null,
+   "safetyNote": null
+  }
+ ],
+ "equipmentNote": "Equipment entries are all required; a nested array means any one of them."
+}

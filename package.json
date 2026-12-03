@@ -1,0 +1,10 @@
+{
+  "name": "core-and-hips",
+  "private": true,
+  "type": "module",
+  "description": "Randomised home-exercise tracker (static PWA). No build step; this file only exists for tests.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "serve": "python3 -m http.server -d site 8080"
+  }
+}
