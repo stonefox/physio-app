@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../site/css/app.css">
+<style>.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:10px}.grid .card{padding:8px}.grid h3{font-size:11px}</style></head>
+<body><div class="aurora"></div><div class="grid" id="g"></div>
+<script type="module">
+import { renderFigure } from '../site/js/diagram/mannequin.js';
+import { POSES } from '../site/js/diagram/poses.js';
+const lib = await (await fetch('../site/data/exercises.json')).json();
+const still = new URLSearchParams(location.search).get('t');
+document.getElementById('g').innerHTML = lib.exercises.map(e => `<div class="card slot-${e.slot}"><h3>${e.id}</h3>${renderFigure(POSES[e.id], {label: e.name})}</div>`).join('');
+if (still != null) { document.querySelectorAll('.mq .j').forEach(el => { el.style.animation='none'; el.style.transform = still==='1' ? 'translate(var(--x1),var(--y1)) rotate(var(--a1))' : 'translate(var(--x0),var(--y0)) rotate(var(--a0))'; }); }
+</script></body></html>

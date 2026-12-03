@@ -45,7 +45,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "m-puppy",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -90,7 +93,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "m-hipflexor",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -120,7 +126,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "m-addrock",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -155,7 +164,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "m-9090",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -180,7 +192,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "m-latrock",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -205,7 +220,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "m-thread",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -254,7 +272,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-breathing",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -278,7 +299,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-heelslide",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -302,7 +326,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-fallout",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -351,7 +378,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-bklift",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -375,7 +405,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-deadbug-legs",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -403,7 +436,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-curlup",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -445,7 +481,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-legext",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -483,7 +522,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-toetap-overhead",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -512,7 +554,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-plank",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -536,7 +581,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-deadbug",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -560,7 +608,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-birddog",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -585,7 +636,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-overhead-bench",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -610,7 +664,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-deadbug-weighted",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -634,7 +691,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-bear",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -658,7 +718,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "a-pallof",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -696,7 +759,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-add-lying",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -725,7 +791,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-abduction",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -749,7 +818,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-clam",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -791,7 +863,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-add-standing",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -820,7 +895,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-toetaps",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -845,7 +923,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-clam-banded",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -869,7 +950,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-sideplank-knees",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -899,7 +983,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-copenhagen-bent",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -923,7 +1010,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-sideplank",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -952,7 +1042,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-slbridge",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -976,7 +1069,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-sideplank-lift",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1005,7 +1101,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-slbridge-march",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1030,7 +1129,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "b-copenhagen-long",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": "Only once your physio OKs it."
   },
   {
@@ -1054,7 +1156,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-slstand",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1076,7 +1181,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-splitshift",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1100,7 +1208,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-stepup-low",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1142,7 +1253,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-curtsy-wall",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1166,7 +1280,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-stepup-high",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1198,7 +1315,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-rdl-supported",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1222,7 +1342,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-march-banded",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1246,7 +1369,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-slsquat-box",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1268,7 +1394,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-revlunge",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1292,7 +1421,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-latstep",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1321,7 +1453,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-rdl-kb",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1345,7 +1480,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-bulgarian",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1369,7 +1507,10 @@
    "cues": [],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "c-latstep-high",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   },
   {
@@ -1403,7 +1544,10 @@
    ],
    "cueSources": [],
    "video": null,
-   "diagram": null,
+   "diagram": {
+    "pose": "x-tyi",
+    "renderer": "js/diagram/poses.js"
+   },
    "safetyNote": null
   }
  ],
