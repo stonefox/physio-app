@@ -55,16 +55,35 @@ export function equipmentLine(ex, names) {
   return list.length ? list.join(' · ') : 'No equipment';
 }
 
-/** Full card body (no work area). */
-export function exerciseDetail(ex, names, { level } = {}) {
+/** Steps, plus where you should and shouldn't feel it. */
+export function howTo(ex, areas = {}) {
+  const h = ex.howTo;
+  if (!h) return '';
+  const area = (a, cls) => {
+    const d = areas[a.area] || { name: a.area, where: '' };
+    return `<li class="${cls}"><span class="dot"></span><div><b>${esc(d.name)}</b>${d.where ? ` <span class="muted">(${esc(d.where)})</span>` : ''}${a.note ? `<div class="small">${esc(a.note)}</div>` : ''}</div></li>`;
+  };
   return `
-  <div class="slot-${ex.slot} stack">
+    <ol class="steps">${h.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+    <h3 class="feel-h good">${ICONS.check} You should feel</h3>
+    <ul class="feel">${h.feel.map(a => area(a, 'yes')).join('')}</ul>
+    <h3 class="feel-h bad">${ICONS.alert} You shouldn't feel</h3>
+    <ul class="feel">${h.avoid.map(a => area(a, 'no')).join('')}</ul>
+    <p class="small muted">A stretch or muscle effort is fine. Sharp, pinching or lingering pain isn't — stop, and log it in the pain score. Steps written for this app from the sources and your physio's cues; check anything unclear with your physio.</p>`;
+}
+
+/** Full card body (no work area). */
+export function exerciseDetail(ex, names, { level, areas } = {}) {
+  return `
+  <div class="slot-${ex.slot} stack ex-detail">
     <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:8px">${slotBadge(ex, level)}
       ${ex.unilateral ? '<span class="chip">Left first</span>' : ''}</div>
     <h2>${esc(ex.name)}</h2>
     <div class="fig-wrap">${figure(ex)}</div>
     <div class="chips"><span class="chip">${ICONS.target}${esc(ex.dose.text)}</span><span class="chip">${esc(equipmentLine(ex, names))}</span></div>
     ${ex.safetyNote ? `<div class="card tight banner warn"><div class="ic">${ICONS.alert}</div><p style="margin:0">${esc(ex.safetyNote)}</p></div>` : ''}
+    ${ex.howTo ? `<h3>How to do it</h3>${howTo(ex, areas)}` : ''}
+    <h3>Cues</h3>
     ${cueList(ex)}
     ${videoLite(ex.video)}
   </div>`;

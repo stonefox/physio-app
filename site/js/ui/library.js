@@ -26,7 +26,7 @@ export function renderLibrary(root, openId) {
   const open = id => {
     const ex = byId(id);
     if (!ex) return;
-    modal(`${exerciseDetail(ex, app.equipmentNames)}<button class="btn ghost block" data-close>Close</button>`, { onMount: m => wireVideos(m) });
+    modal(`${exerciseDetail(ex, app.equipmentNames, { areas: app.bodyAreas })}<button class="btn ghost block" data-close>Close</button>`, { onMount: m => wireVideos(m) });
   };
   root.querySelectorAll('[data-ex]').forEach(b => b.addEventListener('click', () => open(b.dataset.ex)));
   if (openId) open(openId);

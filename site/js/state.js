@@ -15,6 +15,7 @@ export const app = {
   lib: [],
   globalCues: [],
   equipmentNames: {},
+  bodyAreas: {},
   sync: { status: 'idle', message: '', lastSync: loadMeta().lastSync || null },
 };
 

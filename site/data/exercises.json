@@ -94,7 +94,41 @@
         "pose": "m-puppy",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Start on hands and knees with your hips over your knees.",
+          "Walk your hands forward and let your chest sink towards the mat. Hips stay roughly over your knees — don't sit back onto your heels.",
+          "Press your hands into the mat and reach long. Hold and breathe (middle).",
+          "Walk both hands over to the left and hold — you'll feel the right side. Then walk them over to the right and hold.",
+          "Walk your hands back in and come up slowly."
+        ],
+        "feel": [
+          {
+            "area": "lats"
+          },
+          {
+            "area": "shoulders"
+          },
+          {
+            "area": "spine"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your hips are sagging. Drop to an easier version or shorten the hold."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          },
+          {
+            "area": "knee",
+            "note": "Pad your knees with a folded towel."
+          }
+        ]
+      }
     },
     {
       "id": "m-hipflexor",
@@ -149,7 +183,37 @@
         "pose": "m-hipflexor",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Kneel on one knee with the other foot flat in front, front knee over the ankle. Put the roller or towel under the back shin.",
+          "Tuck your bum under (tilt the pelvis back) and squeeze the bum on the kneeling side.",
+          "Push the back shin down into the roller or towel.",
+          "Reach the arm on the kneeling side up overhead.",
+          "Keep your back from arching. Hold and breathe, then swap sides."
+        ],
+        "feel": [
+          {
+            "area": "hipFront"
+          },
+          {
+            "area": "quads"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "You're arching instead of tucking. Tuck your bum under more and lean forward less."
+          },
+          {
+            "area": "knee",
+            "note": "Add more padding under the kneeling knee."
+          }
+        ]
+      }
     },
     {
       "id": "m-addrock",
@@ -214,7 +278,34 @@
         "pose": "m-addrock",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Start on hands and knees, hands under shoulders.",
+          "Straighten one leg out to the side with the foot flat and toes pointing forward.",
+          "Keeping your back flat, slowly rock your hips back towards your heel.",
+          "Stop when you feel a stretch along the inner thigh of the straight leg, then rock forward again."
+        ],
+        "feel": [
+          {
+            "area": "innerThigh"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "groinSharp",
+            "note": "Muscle effort in the middle of the thigh is the goal. Sharp pain up near the bone means ease off — less band, less range."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is rounding. Hinge from the hips and keep your back long."
+          },
+          {
+            "area": "knee",
+            "note": "Keep a soft bend in the straight knee."
+          }
+        ]
+      }
     },
     {
       "id": "m-9090",
@@ -296,7 +387,37 @@
         "pose": "m-9090",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Sit on the mat with your front leg bent at 90° in front of you and your back leg bent at 90° out to the side.",
+          "Hold a small weight at your chest and sit up tall.",
+          "Hinge forward from the hips, reaching the weight out over your front shin. Lead with your chest.",
+          "Come back up tall. Do 5, then swap your legs to the other side and repeat."
+        ],
+        "feel": [
+          {
+            "area": "glute"
+          },
+          {
+            "area": "hipFront"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Twisting in the knee means ease off. Sit on a cushion so the hips are higher."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is rounding. Hinge from the hips and keep your back long."
+          },
+          {
+            "area": "hipPinch",
+            "note": "Ease off the range. A stretch or muscle effort is fine; pinching isn't."
+          }
+        ]
+      }
     },
     {
       "id": "m-latrock",
@@ -369,7 +490,36 @@
         "pose": "m-latrock",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Kneel with your hands on a foam roller in front of you, knees about hip-width apart.",
+          "Sit your hips back towards your heels as the roller rolls forward. Keep your arms straight and your head between your arms.",
+          "Pause and breathe into the side of your back, then rock forward.",
+          "For each side, put your hands on the roller slightly off to the opposite side."
+        ],
+        "feel": [
+          {
+            "area": "lats"
+          },
+          {
+            "area": "shoulders"
+          },
+          {
+            "area": "spine"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your hips are sagging. Drop to an easier version or shorten the hold."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          }
+        ]
+      }
     },
     {
       "id": "m-thread",
@@ -442,7 +592,40 @@
         "pose": "m-thread",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Start on hands and knees, hands under shoulders and knees under hips. Rest one hand on the roller.",
+          "Roll that hand under your body towards the opposite side, letting the shoulder lower towards the floor.",
+          "Let your chest and head turn with it.",
+          "Pause, then roll back to the start. Keep your hips still over your knees throughout."
+        ],
+        "feel": [
+          {
+            "area": "upperBack"
+          },
+          {
+            "area": "shoulders"
+          },
+          {
+            "area": "spine"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Your hips are swinging. Keep them over your knees and turn from the upper back."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          }
+        ]
+      }
     },
     {
       "id": "a-breathing",
@@ -501,7 +684,42 @@
         "pose": "a-breathing",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with knees bent and feet flat. Use a pillow under your head if your neck needs it.",
+          "Rest your hands on your lower ribs.",
+          "Breathe in and feel your ribs widen sideways into your hands.",
+          "Breathe out slowly while gently drawing your hip bones towards each other. Keep the ribs wide (\"keep the circle open\").",
+          "Keep the effort small — your physio's words: \"just do it less\"."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "ribs"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "absGrip",
+            "note": "Too much effort. Soften and do less."
+          },
+          {
+            "area": "doming",
+            "note": "Too much effort for now. Breathe out and do less."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          },
+          {
+            "area": "lowBack",
+            "note": "Let the back rest naturally. Don't force it flat."
+          }
+        ]
+      }
     },
     {
       "id": "a-heelslide",
@@ -573,7 +791,33 @@
         "pose": "a-heelslide",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with knees bent and feet flat.",
+          "Breathe out and gently draw your belly button in towards your spine.",
+          "Slowly slide one heel along the floor until the leg is straight, keeping the sole of the foot on the floor.",
+          "Slide it back. Keep your pelvis still and your back from arching the whole time."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "abs"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "doming",
+            "note": "Too much effort for now. Breathe out and do less."
+          }
+        ]
+      }
     },
     {
       "id": "a-fallout",
@@ -645,7 +889,36 @@
         "pose": "a-fallout",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with knees bent and feet flat.",
+          "Put your hands on your lower tummy, just inside your hip bones, and gently tighten your tummy.",
+          "Let one knee slowly fall out to the side — only as far as your pelvis stays completely still.",
+          "Bring the knee back up with control. Switch sides."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "obliques"
+          },
+          {
+            "area": "innerThigh"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Your pelvis is rocking. Make the movement smaller."
+          },
+          {
+            "area": "groinSharp",
+            "note": "Muscle effort in the middle of the thigh is the goal. Sharp pain up near the bone means ease off — less band, less range."
+          }
+        ]
+      }
     },
     {
       "id": "a-bklift",
@@ -704,7 +977,40 @@
         "pose": "a-bklift",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with knees bent, feet flat and hands on your lower ribs.",
+          "Breathe in to widen the ribs, then breathe out and gently draw your hip bones together.",
+          "Keeping the knee bent, lift one foot until the knee is over the hip.",
+          "Lower it slowly. Keep the ribs wide and the pelvis still. Alternate sides."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "abs"
+          },
+          {
+            "area": "hipFront"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "doming",
+            "note": "Too much effort for now. Breathe out and do less."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          }
+        ]
+      }
     },
     {
       "id": "a-deadbug-legs",
@@ -776,7 +1082,37 @@
         "pose": "a-deadbug-legs",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with your hips and knees bent to 90°, knees over hips (\"tabletop\").",
+          "Breathe out and gently set your core so your low back rests flat on the mat.",
+          "Slowly lower one heel towards the floor, keeping the knee bent, and tap.",
+          "Bring it back up and switch. Only go as low as your back stays flat."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "abs"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "doming",
+            "note": "Too much effort for now. Breathe out and do less."
+          },
+          {
+            "area": "hipPinch",
+            "note": "Ease off the range. A stretch or muscle effort is fine; pinching isn't."
+          }
+        ]
+      }
     },
     {
       "id": "a-curlup",
@@ -852,7 +1188,34 @@
         "pose": "a-curlup",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with one knee bent and the other leg straight.",
+          "Slide your hands, palms down, under the natural arch of your low back.",
+          "Gently draw in your deep core first.",
+          "Lift your head and shoulders just slightly off the mat — chin slightly tucked, eyes up, not at your toes.",
+          "Hold for 5 s while breathing, then lower. Swap the bent leg halfway through."
+        ],
+        "feel": [
+          {
+            "area": "abs"
+          },
+          {
+            "area": "deepCore"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "neck",
+            "note": "Your neck is doing the lifting. Lift less and keep the chin and head as one unit."
+          },
+          {
+            "area": "lowBack",
+            "note": "Your back is pressing down or arching off your hands. Keep it still on your hands."
+          }
+        ]
+      }
     },
     {
       "id": "a-legext",
@@ -904,7 +1267,36 @@
         "pose": "a-legext",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back. Breathe in to widen the ribs, then breathe out and draw your hip bones together.",
+          "Bring one leg up to tabletop (knee over hip, bent to 90°).",
+          "Slowly straighten that leg out long, hovering just above the floor.",
+          "Bring it back to tabletop. Keep your back steady and switch sides."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "abs"
+          },
+          {
+            "area": "hipFront"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "doming",
+            "note": "Too much effort for now. Breathe out and do less."
+          }
+        ]
+      }
     },
     {
       "id": "a-toetap-overhead",
@@ -952,7 +1344,40 @@
         "pose": "a-toetap-overhead",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back holding a weight in both hands, arms reaching back overhead only as far as your ribs stay down.",
+          "Bring both legs to tabletop (knees over hips, bent to 90°).",
+          "Keeping the knee bent, lower one foot to tap the floor.",
+          "Bring it back and alternate. Ribs wide, hip bones together, arms still."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "abs"
+          },
+          {
+            "area": "lats"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "doming",
+            "note": "Too much effort for now. Breathe out and do less."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          }
+        ]
+      }
     },
     {
       "id": "a-plank",
@@ -1028,7 +1453,44 @@
         "pose": "a-plank",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Forearms on the mat with your elbows under your shoulders.",
+          "Step your feet back so you're in a straight line from head to heels.",
+          "Shift your weight slightly forward over your shoulders.",
+          "Squeeze your core and bum, and breathe. Hips don't dip or pop up.",
+          "Hold, then lower your knees down."
+        ],
+        "feel": [
+          {
+            "area": "abs"
+          },
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "shoulders"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your hips are sagging. Drop to an easier version or shorten the hold."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          }
+        ]
+      }
     },
     {
       "id": "a-deadbug",
@@ -1100,7 +1562,38 @@
         "pose": "a-deadbug",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with your hips and knees bent to 90°, knees over hips (\"tabletop\").",
+          "Breathe out and gently set your core so your low back rests flat on the mat.",
+          "Reach both arms straight up towards the ceiling.",
+          "Slowly lower one arm back overhead and the opposite leg out long, hovering above the floor.",
+          "Bring them back and switch sides. Only go as far as your back stays flat."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "abs"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          },
+          {
+            "area": "doming",
+            "note": "Too much effort for now. Breathe out and do less."
+          }
+        ]
+      }
     },
     {
       "id": "a-birddog",
@@ -1172,7 +1665,43 @@
         "pose": "a-birddog",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Start on hands and knees, hands under shoulders and knees under hips.",
+          "Set your core and keep your back flat — imagine a cup of water balanced on it.",
+          "Reach one arm forward and the opposite leg back until they're in line with your back.",
+          "Hold briefly, then bring them back and switch sides."
+        ],
+        "feel": [
+          {
+            "area": "glute"
+          },
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "obliques"
+          },
+          {
+            "area": "upperBack"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Your leg is lifting too high. Keep it at hip height."
+          },
+          {
+            "area": "hamCramp",
+            "note": "Walk your foot a little closer to your bum and squeeze your bum more."
+          },
+          {
+            "area": "wrists",
+            "note": "Spread your fingers and press through the whole hand, or use your fists."
+          }
+        ]
+      }
     },
     {
       "id": "a-overhead-bench",
@@ -1233,7 +1762,41 @@
         "pose": "a-overhead-bench",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back along the bench with knees bent and feet flat.",
+          "Hold the 5 kg weight in both hands above your chest, arms almost straight.",
+          "Keep your ribs down and your low back resting on the bench.",
+          "Slowly reach the weight back overhead — only as far as your ribs stay down.",
+          "Breathe out as you bring it back over your chest."
+        ],
+        "feel": [
+          {
+            "area": "lats"
+          },
+          {
+            "area": "abs"
+          },
+          {
+            "area": "deepCore"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          }
+        ]
+      }
     },
     {
       "id": "a-deadbug-weighted",
@@ -1306,7 +1869,41 @@
         "pose": "a-deadbug-weighted",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with your hips and knees bent to 90°, knees over hips (\"tabletop\").",
+          "Breathe out and gently set your core so your low back rests flat on the mat.",
+          "Hold the weight in both hands with your arms straight up over your chest.",
+          "Keeping the arms still, slowly lower one leg out long, hovering above the floor.",
+          "Bring it back and switch legs. Only go as far as your back stays flat."
+        ],
+        "feel": [
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "abs"
+          },
+          {
+            "area": "shoulders"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          },
+          {
+            "area": "doming",
+            "note": "Too much effort for now. Breathe out and do less."
+          }
+        ]
+      }
     },
     {
       "id": "a-bear",
@@ -1378,7 +1975,44 @@
         "pose": "a-bear",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Start on hands and knees: hands under shoulders, knees under hips, toes tucked under.",
+          "Set your core and breathe out.",
+          "Lift your knees just 1–2 inches off the floor.",
+          "Keep your back flat and your hips level with your shoulders. Push the floor away.",
+          "Hold and breathe, then lower your knees with control."
+        ],
+        "feel": [
+          {
+            "area": "abs"
+          },
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "quads"
+          },
+          {
+            "area": "shoulders"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your hips are sagging. Drop to an easier version or shorten the hold."
+          },
+          {
+            "area": "wrists",
+            "note": "Spread your fingers and press through the whole hand."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          }
+        ]
+      }
     },
     {
       "id": "a-pallof",
@@ -1450,7 +2084,36 @@
         "pose": "a-pallof",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Anchor the band at chest height and stand side-on to it, feet hip-width, knees soft.",
+          "Hold the band at your chest with both hands.",
+          "Press your hands straight out from your belly. Don't let the band pull you round.",
+          "Hold for a moment, then bring your hands back in. Turn round to do the other side."
+        ],
+        "feel": [
+          {
+            "area": "obliques"
+          },
+          {
+            "area": "deepCore"
+          },
+          {
+            "area": "abs"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "You're twisting. Stand closer to the anchor or use a lighter band."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Keep your shoulders down away from your ears."
+          }
+        ]
+      }
     },
     {
       "id": "b-add-lying",
@@ -1498,7 +2161,34 @@
         "pose": "b-add-lying",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back. Anchor the band out to the side and loop it round the ankle nearest the anchor.",
+          "Let the band take that leg out to the side to start.",
+          "Pull the leg in until your heels meet (heel to heel).",
+          "Hold for 3 s, then let it out slowly. Switch sides."
+        ],
+        "feel": [
+          {
+            "area": "innerThigh"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "groinSharp",
+            "note": "Muscle effort in the middle of the thigh is the goal. Sharp pain up near the bone means ease off — less band, less range."
+          },
+          {
+            "area": "lowBack",
+            "note": "Keep your pelvis still. Make the movement smaller."
+          },
+          {
+            "area": "hipPinch",
+            "note": "Ease off the range. A stretch or muscle effort is fine; pinching isn't."
+          }
+        ]
+      }
     },
     {
       "id": "b-abduction",
@@ -1574,7 +2264,34 @@
         "pose": "b-abduction",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your side. Bend the bottom knee for balance and keep the top leg straight, in line with your body.",
+          "Roll the top hip slightly forward and keep your toes pointing forward.",
+          "Lift the top leg towards the ceiling, keeping it straight and the hips stacked.",
+          "Squeeze at the top, then lower slowly."
+        ],
+        "feel": [
+          {
+            "area": "sideGlute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "frontOuterHip",
+            "note": "Roll the top hip slightly forward and keep the toes pointing forward or slightly down."
+          },
+          {
+            "area": "sideWaist",
+            "note": "Lift lower. The hip should move, not the waist."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          }
+        ]
+      }
     },
     {
       "id": "b-clam",
@@ -1646,7 +2363,33 @@
         "pose": "b-clam",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your side with hips and knees bent, stacked on top of each other, feet together.",
+          "Rest your head on your arm.",
+          "Keeping your feet together, lift the top knee — only as high as you can without your pelvis rolling back.",
+          "Lower slowly."
+        ],
+        "feel": [
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "frontOuterHip",
+            "note": "Roll the top hip slightly forward and keep the toes pointing forward or slightly down."
+          },
+          {
+            "area": "lowBack",
+            "note": "Your pelvis is rolling back. Lift lower."
+          }
+        ]
+      }
     },
     {
       "id": "b-add-standing",
@@ -1698,7 +2441,33 @@
         "pose": "b-add-standing",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Anchor the band low. Stand side-on to it and loop it round the ankle nearest the anchor.",
+          "Step away until there's tension. Hold something for balance if you need to.",
+          "Standing tall, pull the leg in to meet your other heel.",
+          "Hold for 3 s, then let it out slowly. Turn round for the other side."
+        ],
+        "feel": [
+          {
+            "area": "innerThigh"
+          },
+          {
+            "area": "sideGlute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "groinSharp",
+            "note": "Muscle effort in the middle of the thigh is the goal. Sharp pain up near the bone means ease off — less band, less range."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means you're leaning. Stand taller and use less band or a smaller step."
+          }
+        ]
+      }
     },
     {
       "id": "b-toetaps",
@@ -1762,7 +2531,37 @@
         "pose": "b-toetaps",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Put the band round your ankles and stand with feet hip-width apart, knees soft.",
+          "Keeping your hips level and toes pointing forward, tap one foot out to the side.",
+          "Bring it back with control. Do all the reps on one side, then switch.",
+          "You should feel your bum working — if not, bend your knees a little more."
+        ],
+        "feel": [
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "frontOuterHip",
+            "note": "Roll the top hip slightly forward and keep the toes pointing forward or slightly down."
+          },
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "sideWaist",
+            "note": "Tap less wide and keep the hips level."
+          }
+        ]
+      }
     },
     {
       "id": "b-clam-banded",
@@ -1835,7 +2634,33 @@
         "pose": "b-clam-banded",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Put the band just above your knees. Lie on your side with hips and knees bent, stacked, feet together.",
+          "Rest your head on your arm.",
+          "Keeping your feet together, lift the top knee against the band — no rolling back of the pelvis.",
+          "Hold briefly, then lower slowly."
+        ],
+        "feel": [
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "frontOuterHip",
+            "note": "Roll the top hip slightly forward and keep the toes pointing forward or slightly down."
+          },
+          {
+            "area": "lowBack",
+            "note": "Your pelvis is rolling back. Lift lower or use a lighter band."
+          }
+        ]
+      }
     },
     {
       "id": "b-sideplank-knees",
@@ -1907,7 +2732,41 @@
         "pose": "b-sideplank-knees",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your side with your forearm on the mat and your elbow right under your shoulder.",
+          "Bend your knees behind you so your shoulders, hips and knees are in a line.",
+          "Push the forearm (and knees or feet) into the floor to lift your hips until you're in a straight line.",
+          "Keep the hips stacked — don't let them roll forward or back. Look straight ahead.",
+          "Hold and breathe, then lower with control."
+        ],
+        "feel": [
+          {
+            "area": "obliques"
+          },
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "shoulders"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          },
+          {
+            "area": "lowBack",
+            "note": "Your hips are sagging or rolling. Shorten the hold."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          }
+        ]
+      }
     },
     {
       "id": "b-copenhagen-bent",
@@ -1972,7 +2831,40 @@
         "pose": "b-copenhagen-bent",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your side next to the bench, forearm on the floor with the elbow under your shoulder.",
+          "Rest the inside of your top knee on the bench, with the bottom leg underneath.",
+          "Lift your hips up fast into a straight line.",
+          "Lower over 3 s and hold for 2 s — the tempo your physio gave."
+        ],
+        "feel": [
+          {
+            "area": "innerThigh"
+          },
+          {
+            "area": "obliques"
+          },
+          {
+            "area": "shoulders"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "groinSharp",
+            "note": "Muscle effort in the middle of the thigh is the goal. Sharp pain up near the bone means ease off — less band, less range."
+          },
+          {
+            "area": "knee",
+            "note": "Pad the knee on the bench."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          }
+        ]
+      }
     },
     {
       "id": "b-sideplank",
@@ -2044,7 +2936,41 @@
         "pose": "b-sideplank",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your side with your forearm on the mat and your elbow right under your shoulder.",
+          "Straighten your legs with your feet stacked, or one in front of the other for balance.",
+          "Push the forearm (and knees or feet) into the floor to lift your hips until you're in a straight line.",
+          "Keep the hips stacked — don't let them roll forward or back. Look straight ahead.",
+          "Hold and breathe, then lower with control."
+        ],
+        "feel": [
+          {
+            "area": "obliques"
+          },
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "shoulders"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          },
+          {
+            "area": "lowBack",
+            "note": "Your hips are sagging or rolling. Go back to the knee version or shorten the hold."
+          },
+          {
+            "area": "neck",
+            "note": "Tuck your chin slightly and let your head rest. A pillow helps."
+          }
+        ]
+      }
     },
     {
       "id": "b-slbridge",
@@ -2120,7 +3046,37 @@
         "pose": "b-slbridge",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with knees bent and feet flat, hip-width apart.",
+          "Lift one foot off the floor.",
+          "Push through the other foot and lift your hips until they're level with your shoulders. Squeeze your bum (your pervy-old-man cue).",
+          "Hold briefly, then lower slowly with the hips level. Switch sides."
+        ],
+        "feel": [
+          {
+            "area": "glute"
+          },
+          {
+            "area": "hamstrings"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "hamCramp",
+            "note": "Walk your foot a little closer to your bum and squeeze your bum more."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          },
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          }
+        ]
+      }
     },
     {
       "id": "b-sideplank-lift",
@@ -2192,7 +3148,41 @@
         "pose": "b-sideplank-lift",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your side with your forearm on the mat and your elbow right under your shoulder.",
+          "Straighten your legs with your feet stacked.",
+          "Push the forearm (and knees or feet) into the floor to lift your hips until you're in a straight line.",
+          "With your hips up, lift the top leg, then lower it. Keep your hips from dropping.",
+          "Do your reps, then lower with control."
+        ],
+        "feel": [
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "obliques"
+          },
+          {
+            "area": "shoulders"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          },
+          {
+            "area": "lowBack",
+            "note": "Your hips are dropping. Do fewer lifts."
+          },
+          {
+            "area": "frontOuterHip",
+            "note": "Roll the top hip slightly forward and keep the toes pointing forward or slightly down."
+          }
+        ]
+      }
     },
     {
       "id": "b-slbridge-march",
@@ -2268,7 +3258,33 @@
         "pose": "b-slbridge-march",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie on your back with knees bent and feet flat, hip-width apart.",
+          "Push through both feet to lift your hips. Squeeze your bum.",
+          "Keeping your hips level and high, lift one foot off the floor, then put it down.",
+          "Alternate feet. Your hips shouldn't drop or twist."
+        ],
+        "feel": [
+          {
+            "area": "glute"
+          },
+          {
+            "area": "hamstrings"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "hamCramp",
+            "note": "Walk your foot a little closer to your bum and squeeze your bum more."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is arching. Reset your ribs and pelvis and do less range."
+          }
+        ]
+      }
     },
     {
       "id": "b-copenhagen-long",
@@ -2341,7 +3357,41 @@
         "pose": "b-copenhagen-long",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": "Only once your physio OKs it."
+      "safetyNote": "Only once your physio OKs it.",
+      "howTo": {
+        "steps": [
+          "Only once your physio OKs it.",
+          "Lie on your side next to the bench, forearm on the floor with the elbow under your shoulder.",
+          "Rest the inside of your top ankle or foot on the bench with the leg straight.",
+          "Lift your hips into a straight line from your body through the top leg.",
+          "Lower over 3 s and hold for 2 s, as with the bent-knee version."
+        ],
+        "feel": [
+          {
+            "area": "innerThigh"
+          },
+          {
+            "area": "obliques"
+          },
+          {
+            "area": "shoulders"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "groinSharp",
+            "note": "Muscle effort in the middle of the thigh is the goal. Sharp pain up near the bone means ease off — less band, less range."
+          },
+          {
+            "area": "knee",
+            "note": "Pain on the inside of the knee means go back to the bent-knee version."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          }
+        ]
+      }
     },
     {
       "id": "c-slstand",
@@ -2413,7 +3463,36 @@
         "pose": "c-slstand",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand facing the mirror with feet hip-width apart.",
+          "Shift your weight onto one leg and lift the other foot.",
+          "Watch your belt line in the mirror and keep it level — don't let the lifted side drop.",
+          "Keep a soft knee and hold for 30 s. Touch the wall lightly if you need to."
+        ],
+        "feel": [
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "feet"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "sideWaist",
+            "note": "Keep the pelvis level instead of hitching the hip."
+          },
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          }
+        ]
+      }
     },
     {
       "id": "c-splitshift",
@@ -2471,7 +3550,36 @@
         "pose": "c-splitshift",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand in a split stance, one foot forward, and stand tall.",
+          "Slowly shift your weight forward onto the front leg, letting the front knee bend a little over the ankle.",
+          "Shift back again.",
+          "Do all the reps, then switch feet."
+        ],
+        "feel": [
+          {
+            "area": "glute"
+          },
+          {
+            "area": "quads"
+          },
+          {
+            "area": "sideGlute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means you're leaning. Stand taller and use less band or a smaller step."
+          }
+        ]
+      }
     },
     {
       "id": "c-stepup-low",
@@ -2543,7 +3651,36 @@
         "pose": "c-stepup-low",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand facing the step and put your whole foot on it.",
+          "Lean slightly forward and push through that foot to stand up on the step.",
+          "Don't push off from the bottom foot. Keep the knee pointing over your toes.",
+          "Step back down with control."
+        ],
+        "feel": [
+          {
+            "area": "glute"
+          },
+          {
+            "area": "quads"
+          },
+          {
+            "area": "sideGlute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means you're leaning. Stand taller and use less band or a smaller step."
+          }
+        ]
+      }
     },
     {
       "id": "c-curtsy-wall",
@@ -2595,7 +3732,37 @@
         "pose": "c-curtsy-wall",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand facing the wall with your hands on it at chest height.",
+          "Step one leg back and behind the other, like a curtsy.",
+          "Push the front hip out to the side.",
+          "Lunge down while sliding your hands up the wall, like a standing child's pose. Keep your chest open.",
+          "Come back up. 5 each side."
+        ],
+        "feel": [
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "glute"
+          },
+          {
+            "area": "quads"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Twisting in the knee means a smaller step and less depth."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means you're leaning. Stand taller and use less band or a smaller step."
+          }
+        ]
+      }
     },
     {
       "id": "c-stepup-high",
@@ -2655,7 +3822,36 @@
         "pose": "c-stepup-high",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand facing the higher step and put your whole foot on it.",
+          "Lean slightly forward and push through that foot to stand up. Don't push off from the bottom foot.",
+          "Keep the knee pointing over your toes.",
+          "Lower back down slowly over 3 s."
+        ],
+        "feel": [
+          {
+            "area": "glute"
+          },
+          {
+            "area": "quads"
+          },
+          {
+            "area": "sideGlute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means you're leaning. Stand taller and use less band or a smaller step."
+          }
+        ]
+      }
     },
     {
       "id": "c-rdl-supported",
@@ -2734,7 +3930,33 @@
         "pose": "c-rdl-supported",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand on one leg with your fingertips on a wall or chair. Keep a soft bend in the standing knee.",
+          "Hinge at the hips: your chest goes forward and down as the free leg lifts behind you.",
+          "Keep your back long and your hips square — the lifted side doesn't rotate up.",
+          "Squeeze your bum (your pervy-old-man cue) to come back up."
+        ],
+        "feel": [
+          {
+            "area": "hamstrings"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is rounding. Hinge from the hips and keep your back long."
+          },
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          }
+        ]
+      }
     },
     {
       "id": "c-march-banded",
@@ -2806,7 +4028,36 @@
         "pose": "c-march-banded",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Loop the band round your feet and stand tall. Hold a wall if you need to.",
+          "Set your core and keep a neutral posture.",
+          "Slowly lift one knee up towards hip height against the band.",
+          "Lower with control. Don't lean back."
+        ],
+        "feel": [
+          {
+            "area": "hipFront"
+          },
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "deepCore"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "hipPinch",
+            "note": "Ease off the range. A stretch or muscle effort is fine; pinching isn't."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means you're leaning. Stand taller and use less band or a smaller step."
+          }
+        ]
+      }
     },
     {
       "id": "c-slsquat-box",
@@ -2878,7 +4129,36 @@
         "pose": "c-slsquat-box",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand in front of the box on one leg, with the other foot just off the floor.",
+          "Sit your hips back and lean your chest slightly forward as you bend the knee.",
+          "Lower slowly until you touch the box. Keep the knee over your toes.",
+          "Push through your foot to stand back up."
+        ],
+        "feel": [
+          {
+            "area": "quads"
+          },
+          {
+            "area": "glute"
+          },
+          {
+            "area": "sideGlute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is rounding. Hinge from the hips and keep your back long."
+          }
+        ]
+      }
     },
     {
       "id": "c-revlunge",
@@ -2948,7 +4228,36 @@
         "pose": "c-revlunge",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand tall, feet hip-width apart.",
+          "Step one foot back onto the ball of the foot.",
+          "Lower the back knee towards the floor, keeping your weight mostly in the front leg and the front knee over the ankle.",
+          "Push through the front foot to stand. Go slowly."
+        ],
+        "feel": [
+          {
+            "area": "glute"
+          },
+          {
+            "area": "quads"
+          },
+          {
+            "area": "hipFront"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means you're leaning. Stand taller and use less band or a smaller step."
+          }
+        ]
+      }
     },
     {
       "id": "c-latstep",
@@ -3020,7 +4329,36 @@
         "pose": "c-latstep",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand side-on on the step with one foot on it and the other hanging off the side.",
+          "Keep your hips level.",
+          "Slowly bend the standing knee to lower the other heel until it just touches the floor.",
+          "Stand back up without pushing off from the floor."
+        ],
+        "feel": [
+          {
+            "area": "quads"
+          },
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "sideWaist",
+            "note": "Keep both hips level instead of hitching."
+          }
+        ]
+      }
     },
     {
       "id": "c-rdl-kb",
@@ -3096,7 +4434,33 @@
         "pose": "c-rdl-kb",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand on one leg holding the kettlebell in the opposite hand. Keep a soft bend in the standing knee.",
+          "Hinge at the hips: your chest goes forward as the free leg lifts behind and the bell lowers close to your leg.",
+          "Keep your back long and your hips square.",
+          "Squeeze your bum to stand back up."
+        ],
+        "feel": [
+          {
+            "area": "hamstrings"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "lowBack",
+            "note": "Usually means your back is rounding. Hinge from the hips and keep your back long."
+          },
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          }
+        ]
+      }
     },
     {
       "id": "c-bulgarian",
@@ -3168,7 +4532,36 @@
         "pose": "c-bulgarian",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand about a long stride in front of the bench and rest the top of your back foot on it.",
+          "Face your pelvis forward and stand tall.",
+          "Lower the back knee towards the floor, keeping the front knee in line with your toes.",
+          "Drive up through the front foot."
+        ],
+        "feel": [
+          {
+            "area": "quads"
+          },
+          {
+            "area": "glute"
+          },
+          {
+            "area": "hipFront"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "lowBack",
+            "note": "Usually means you're leaning. Stand taller and use less band or a smaller step."
+          }
+        ]
+      }
     },
     {
       "id": "c-latstep-high",
@@ -3240,7 +4633,36 @@
         "pose": "c-latstep-high",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Stand side-on on the higher step with one foot on it and the other hanging off the side.",
+          "Keep your hips level.",
+          "Slowly bend the standing knee to lower the other heel until it just touches the floor.",
+          "Stand back up without pushing off from the floor."
+        ],
+        "feel": [
+          {
+            "area": "quads"
+          },
+          {
+            "area": "sideGlute"
+          },
+          {
+            "area": "glute"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "knee",
+            "note": "Keep the knee pointing over your toes and use less depth. Stop if it stays sore."
+          },
+          {
+            "area": "sideWaist",
+            "note": "Keep both hips level instead of hitching."
+          }
+        ]
+      }
     },
     {
       "id": "x-tyi",
@@ -3309,8 +4731,149 @@
         "pose": "x-tyi",
         "renderer": "js/diagram/poses.js"
       },
-      "safetyNote": null
+      "safetyNote": null,
+      "howTo": {
+        "steps": [
+          "Lie face down on the bench with a light weight in each hand and a slight chin tuck.",
+          "T: lift your arms straight out to the sides and squeeze your shoulder blades together. Do 5.",
+          "Y: lift your arms forward in a Y, at an angle overhead. Do 5.",
+          "I: reach your arms straight forward, in line with your ears. Do 5.",
+          "Lengthen at the shoulder as you lift — no shrugging."
+        ],
+        "feel": [
+          {
+            "area": "upperBack"
+          },
+          {
+            "area": "shoulders"
+          }
+        ],
+        "avoid": [
+          {
+            "area": "neck",
+            "note": "You're shrugging or lifting your head. Tuck your chin and keep your shoulders away from your ears."
+          },
+          {
+            "area": "lowBack",
+            "note": "Lift only your arms, not your chest."
+          },
+          {
+            "area": "shoulderPinch",
+            "note": "Push the floor away and keep your shoulders away from your ears. Use less range if it persists."
+          }
+        ]
+      }
     }
   ],
-  "equipmentNote": "Equipment entries are all required; a nested array means any one of them."
+  "equipmentNote": "Equipment entries are all required; a nested array means any one of them.",
+  "bodyAreas": {
+    "deepCore": {
+      "name": "Deep core",
+      "where": "low in your tummy, below the belly button — like a wide belt that wraps round to your back"
+    },
+    "abs": {
+      "name": "Abs",
+      "where": "the front of your tummy, from ribs to pubic bone"
+    },
+    "obliques": {
+      "name": "Side abs",
+      "where": "along your sides, between your lower ribs and your hip bone"
+    },
+    "ribs": {
+      "name": "Rib cage",
+      "where": "your lower ribs widening sideways under your hands"
+    },
+    "glute": {
+      "name": "Bum",
+      "where": "the big muscle of your buttock"
+    },
+    "sideGlute": {
+      "name": "Side bum",
+      "where": "the outer hip, just below the bony top rim of your pelvis"
+    },
+    "innerThigh": {
+      "name": "Inner thigh",
+      "where": "the meaty middle of the inside of your thigh, between groin and knee"
+    },
+    "hipFront": {
+      "name": "Front of the hip",
+      "where": "the crease where your thigh meets your body"
+    },
+    "quads": {
+      "name": "Front of the thigh",
+      "where": "between your hip and the top of your kneecap"
+    },
+    "hamstrings": {
+      "name": "Back of the thigh",
+      "where": "between your sitting bone and the back of your knee"
+    },
+    "lats": {
+      "name": "Lats",
+      "where": "the sides of your back, from your armpit down towards your waist"
+    },
+    "upperBack": {
+      "name": "Upper back",
+      "where": "between and around your shoulder blades"
+    },
+    "shoulders": {
+      "name": "Shoulders",
+      "where": "the round cap of the shoulder and around the armpit"
+    },
+    "spine": {
+      "name": "Along the spine",
+      "where": "a gentle stretch running up the length of your back"
+    },
+    "feet": {
+      "name": "Foot and ankle",
+      "where": "the small muscles in your sole and around the ankle, working to keep you steady"
+    },
+    "lowBack": {
+      "name": "Low back",
+      "where": "just above your belt line"
+    },
+    "neck": {
+      "name": "Neck",
+      "where": "the front or back of your neck"
+    },
+    "doming": {
+      "name": "Tummy doming",
+      "where": "a ridge or bulge popping up down the middle of your tummy"
+    },
+    "absGrip": {
+      "name": "Abs gripping hard",
+      "where": "the front of your tummy going rigid"
+    },
+    "hipPinch": {
+      "name": "Pinch at the front of the hip",
+      "where": "deep in the hip crease, rather than a muscle working"
+    },
+    "groinSharp": {
+      "name": "Sharp groin pain",
+      "where": "high up, where the inner thigh meets the pelvic bone"
+    },
+    "knee": {
+      "name": "Knee pain",
+      "where": "around, under or inside the kneecap"
+    },
+    "hamCramp": {
+      "name": "Cramp in the back of the thigh",
+      "where": "the hamstrings, just above the back of the knee"
+    },
+    "frontOuterHip": {
+      "name": "Front-outer hip",
+      "where": "the front edge of the side bum, roughly where a trouser pocket sits"
+    },
+    "sideWaist": {
+      "name": "Side of the waist hitching",
+      "where": "your waist pulling the hip up towards the ribs"
+    },
+    "shoulderPinch": {
+      "name": "Pinch in the shoulder",
+      "where": "the front or top of the shoulder joint"
+    },
+    "wrists": {
+      "name": "Wrists",
+      "where": "the front of the wrist when weight is on your hands"
+    }
+  }
 }

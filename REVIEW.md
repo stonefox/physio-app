@@ -38,6 +38,14 @@ These are physio exercises I had to interpret for the diagram and the dose:
 
 The diagrams I'm least happy with: **90/90 hip drill, Copenhagen planks, curtsy lunge at the wall, lateral step-downs, clamshells.** Those are hard to show in a 2D side or front view. They're readable, but tell me if any look wrong.
 
+## 5. How-to steps and "where you should / shouldn't feel it" (added after your first session)
+
+Every exercise now has numbered steps, a **You should feel** list and a **You shouldn't feel** list. Each area uses a plain name with where it is in brackets, e.g. *Side bum (the outer hip, just below the bony top rim of your pelvis)*. Each "shouldn't feel" item has a one-line fix.
+
+- I **wrote** these from the saved source pages, your physio's cues and the videos. They aren't quoted, so they're not listed in `docs/sources.md`. Worth a look with your physio, especially for the adductor and Copenhagen work.
+- Exercises where I had to assume the setup (as in §3): the lying adductor pull-ins (on your back, band anchored out to the side), banded toe taps (band round the ankles), the overhead reach (lying along the bench), lat rocks / thread the needle with the roller, and the Copenhagen tempo. I read "fast up, 3 s down, 2 s hold" as written, without guessing where the hold goes.
+- In a session the steps sit in a collapsible "How to do it" panel above the cues. It stays open once you open it. In the Library they're always shown.
+
 ## 4. Summary: exercises × cues × video
 
 | Slot | Level | Exercise | Source | Physio cues | Your cues | Researched | Community | ≥3 cues? | Video (oEmbed-verified) |

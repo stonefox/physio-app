@@ -1,5 +1,5 @@
 // Offline-first service worker. Bump VERSION when shipping changes.
-const VERSION = 'ch-v1';
+const VERSION = 'ch-v2';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'data/exercises.json',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png',

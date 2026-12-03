@@ -385,3 +385,26 @@ code { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; backgroun
 a { color: #ffb3e6; }
 body.focus .nav { display: none; }
 body.focus .app { padding-bottom: calc(24px + var(--safe-b)); }
+
+/* How-to: steps + where to feel it */
+.steps { margin: 0; padding: 0; list-style: none; counter-reset: st; display: grid; gap: 8px; }
+.steps li { counter-increment: st; display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
+.steps li::before { content: counter(st); flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; color: #1e1440; background: linear-gradient(135deg, var(--s1, #ffd25b), var(--s2, #ff3d7f)); margin-top: 1px; }
+.feel-h { display: flex; align-items: center; gap: 6px; margin: 16px 0 8px; }
+.feel-h svg { width: 18px; height: 18px; }
+.feel-h.good { color: var(--good); }
+.feel-h.bad { color: var(--warn); }
+.feel { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.feel li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 14px; background: rgba(0, 0, 0, 0.18); line-height: 1.4; }
+.feel li .dot { flex: none; width: 10px; height: 10px; border-radius: 50%; margin-top: 6px; }
+.feel li.yes .dot { background: var(--good); box-shadow: 0 0 10px var(--good); }
+.feel li.no .dot { background: var(--warn); box-shadow: 0 0 10px var(--warn); }
+.feel li .small { margin-top: 4px; color: var(--ink-2); }
+details.howto summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+details.howto summary::-webkit-details-marker { display: none; }
+details.howto summary h3 { margin: 0; }
+details.howto summary::after { content: '▾'; color: var(--ink-2); transition: transform .2s; }
+details.howto[open] summary::after { transform: rotate(180deg); }
+@media print { details.howto > *:not(summary) { display: block; } }
+.ex-detail { text-align: left; }
+.ex-detail .feel-h { justify-content: flex-start; }

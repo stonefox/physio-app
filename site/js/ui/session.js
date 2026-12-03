@@ -7,7 +7,9 @@ import { hopFlagActive, HOP_MESSAGE } from '../core/checkpoints.js';
 import { TARGET } from '../core/scoring.js';
 import { ICONS, SLOT_INFO } from './icons.js';
 import { esc, modal, confetti, toast } from './dom.js';
-import { figure, slotBadge, cueList, videoLite, wireVideos, equipmentLine } from './card.js';
+import { figure, slotBadge, cueList, videoLite, wireVideos, equipmentLine, howTo } from './card.js';
+
+let howtoOpen = false; // remembered across re-renders within the session
 
 const saveDraft = d => saveMeta({ draft: d });
 const loadDraft = () => loadMeta().draft || null;
@@ -138,9 +140,11 @@ export function renderSession(root, kind = 'full') {
         <button class="btn ghost sm" data-skip style="align-self:center">Skip this one</button>
       </div>
 
+      ${ex.howTo ? `<details class="card howto" ${howtoOpen ? 'open' : ''}><summary><h3>How to do it</h3><span class="small muted">steps · where to feel it</span></summary><div class="stack" style="margin-top:12px">${howTo(ex, app.bodyAreas)}</div></details>` : ''}
       <div class="card stack"><h3>Cues</h3>${cueList(ex)}${videoLite(ex.video)}</div>
     </div>`;
     wireVideos(root);
+    root.querySelector('details.howto')?.addEventListener('toggle', e => { howtoOpen = e.target.open; });
 
     const valEl = root.querySelector('[data-val]');
     const ring = root.querySelector('.ring-fg');

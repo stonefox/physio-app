@@ -64,6 +64,7 @@ async function boot() {
   app.lib = data.exercises;
   app.globalCues = data.globalCues;
   app.equipmentNames = data.equipment;
+  app.bodyAreas = data.bodyAreas || {};
   ensureStarted();
   nav.innerHTML = [
     ['today', '#/', 'Today'], ['progress', '#/progress', 'Progress'], ['library', '#/library', 'Library'], ['settings', '#/settings', 'Settings'],
