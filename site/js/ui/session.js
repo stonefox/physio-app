@@ -239,7 +239,7 @@ export function renderSession(root, kind = 'full') {
   // ── Log ─────────────────────────────────────────────────────
   const renderLog = () => {
     d.pain ??= 0;
-    const done = d.deal.map((c, i) => ({ c, i, ex: byId(c.exerciseId) })).filter(x => x.c.done !== false);
+    const done = d.deal.map((c, i) => ({ c, i, ex: byId(c.exerciseId) })).filter(x => x.c.done !== false && x.ex.slot !== 'M');
     root.innerHTML = `
     <div class="stack">
       <h1>How did it go?</h1>

@@ -19,7 +19,6 @@ export function renderProgress(root) {
   const first = h.weeks[0]?.weekStart || h.current.weekStart;
 
   // Level history: step series per slot.
-  const start = lv.history.length ? null : null;
   const levelSeries = ['A', 'B', 'C'].map(s => {
     const pts = [{ date: first, v: (app.doc.settings.startLevels?.value || { A: 1, B: 1, C: 1 })[s] }];
     for (const c of lv.history.filter(c => c.slot === s)) pts.push({ date: c.date, v: c.to, tip: `${SLOT_INFO[s].name}: L${c.from} → L${c.to} (${c.reason === 'flare' ? 'eased off' : c.reason === 'levelup' ? 'level up' : 'set'})` });
@@ -53,7 +52,7 @@ export function renderProgress(root) {
     <div class="card fade-in"><div class="eyebrow">Sessions per week</div><div class="chart">${sessionsBars(recentWeeks)}</div></div>
 
     <div class="card fade-in"><div class="eyebrow">Current levels</div>
-      <div class="row" style="margin:10px 0;flex-wrap:wrap;gap:8px">${['A', 'B', 'C'].map(s => `<span class="slot-badge slot-${s}"><i>${s}</i>${SLOT_INFO[s].name} · L${lv.levels[s]}${lv.counters[s] ? ` · ${lv.counters[s]}/2 ✓` : ''}</span>`).join('')}</div>
+      <div class="row" style="margin:10px 0;flex-wrap:wrap;gap:8px">${['A', 'B', 'C'].map(s => `<span class="slot-badge slot-${s}"><i>${s}</i>${SLOT_INFO[s].name} · L${lv.levels[s]}${lv.counters[s] && lv.levels[s] < 4 ? ` · ${Math.min(2, lv.counters[s])}/2 ✓` : ''}</span>`).join('')}</div>
       <div class="chart">${lineChart(levelSeries, { step: true, yMin: 1, yMax: 4, yTicks: [1, 2, 3, 4].map(v => ({ v, label: `L${v}` })) })}</div>${legend(levelSeries)}</div>
 
     <div class="card fade-in"><div class="eyebrow">Tier history</div><div class="chart">${lineChart(tierSeries, { step: true, yMin: 0, yMax: 4, yTicks: TIERS.map((n, v) => ({ v, label: n.slice(0, 2) })) })}</div></div>
