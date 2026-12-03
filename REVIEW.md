@@ -1,16 +1,15 @@
-# REVIEW — things for Cat to check
+# REVIEW — things to check
 
-_Last updated: Phase 2 (offline part). The web research and video verification have **not** run yet._
+_Last updated: Phase 2 complete. Videos are verified, researched cues are added, and an independent verification pass has run (see §1)._
 
-## 1. Blocked: cue research and video verification
+## 1. Research and videos: what was done, and what to watch
 
-The cloud session this was built in can't open web pages: YouTube, Reddit and the physio sites are blocked by its network policy. Web search worked, but your brief says cues must come only from pages actually opened, never from search snippets, and every video must be checked with YouTube's oEmbed endpoint. So:
-
-- **No researched or community cues have been added yet.** 41 of 48 exercises still have fewer than 3 cues.
-- **Every `video` is `null`.** No link was guessed.
-- `docs/sources.md` is set up, but its table is empty.
-
-To unblock it, allow these in the environment's network settings: `www.youtube.com`, `www.reddit.com`, `old.reddit.com` and the physio sites (or use the broader access level). Or run Claude Code on your laptop, which has open internet. Either way, the next step is to fill in cues and videos, then do an independent verification pass with a separate agent.
+- **Videos (48/48):** every exercise has one YouTube video. Each was found by searching YouTube and then checked with YouTube's oEmbed endpoint, which confirms the video exists, can be embedded, and has the title and channel shown. One first pick (the curl-up) had embedding turned off, so it was replaced. Nothing was guessed. oEmbed **can't** check what's in the video, so please watch each one once.
+- **Videos from channels that aren't physio clinics** (marked ⚠️ in the table): *Shift Human Performance – Coach Jen Kates* (weighted dead bug), *StrongStrides* (lying adductor pull-ins), *Injury Prevention* (curtsy lunge at the wall), *NCHPAD* (split-stance weight shifts; a US disability-health centre), *Restore Thrive* (higher lateral step-down), *Prime Health Co.* (McGill curl-up) and *The Active Life* (single-leg squat to box). They looked like the best matches, but check them first.
+- **Researched cues (117):** each one comes from a page that was opened and saved, and the supporting quote appears on it word for word (checked by script). They're listed in `docs/sources.md` with the URL and quote. Most come from Hinge Health's physio-written articles, plus Physitrack, UMass Memorial Health, HealthLink BC, ColumbiaDoctors and The Prehab Guys. **Secondary** ones (Peloton, StrengthLog, Tom's Guide) are fitness publications; they cover the 90/90, bear hold, Copenhagen, Bulgarian split squat, pullover-style reach, single-leg RDL, banded march and curl-up.
+- **Some cues are borrowed from a closely related exercise.** For example, "No push-off from the bottom foot" for the step-ups comes from a *lateral* step-up page, and "Neck relaxed, chin tucked, abs on" for the bench reach comes from a foam-roller page. The quote is always shown in `docs/sources.md`, so you can judge.
+- **Community cues: none.** Reddit and most forums refuse automated page fetches. Your brief says cues must come only from pages actually opened, so I didn't add any rather than use search snippets. If you have favourite Reddit threads, paste the links and I'll add up to 2 per exercise.
+- **Your physio's cues always show first**, then yours, then researched ones.
 
 ## 2. Decisions I made that you should check
 
@@ -39,53 +38,53 @@ The diagrams I'm least happy with: **90/90 hip drill, Copenhagen planks, curtsy 
 
 ## 4. Summary: exercises × cues × video
 
-| Slot | Level | Exercise | Source | Physio cues | Your cues | Researched | Community | ≥3 cues? | Video |
+| Slot | Level | Exercise | Source | Physio cues | Your cues | Researched | Community | ≥3 cues? | Video (oEmbed-verified) |
 |---|---|---|---|---|---|---|---|---|---|
-| M | – | Puppy pose — middle and sides | physio | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| M | – | Half-kneeling hip flexor stretch | physio | 4 | 0 | 0 | 0 | ✅ | ⏳ not yet verified |
-| M | – | Adductor rock-back | physio | 1 | 0 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| M | – | 90/90 hip drill with small weight | physio | 1 | 0 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| M | – | Lat rocks on the roller | physio | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| M | – | Thread the needle with the roller | physio | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 1 | Core retraining breathing | physio | 6 | 0 | 0 | 0 | ✅ | ⏳ not yet verified |
-| A | 1 | Heel slides | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 1 | Bent-knee fallouts | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 2 | Bent-knee leg lift | physio | 6 | 0 | 0 | 0 | ✅ | ⏳ not yet verified |
-| A | 2 | Dead bug (legs only) | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 2 | Curl-up with deep-core draw-in | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 3 | Leg extension | physio | 4 | 0 | 0 | 0 | ✅ | ⏳ not yet verified |
-| A | 3 | Bent-knee toe tap with weighted arms overhead | physio | 3 | 0 | 0 | 0 | ✅ | ⏳ not yet verified |
-| A | 3 | Plank | physio | 1 | 0 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| A | 3 | Full dead bug | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 3 | Bird dog | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 4 | Overhead reach on the bench, 5 kg | physio | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 4 | Weighted dead bug | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 4 | Bear hold | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| A | 4 | Banded Pallof press | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| B | 1 | Lying adductor band pull-ins | physio | 2 | 0 | 0 | 0 | ❌ 2 | ⏳ not yet verified |
-| B | 1 | Side-lying hip abduction | added | 0 | 1 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| B | 1 | Clamshell | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| B | 2 | Standing adductor band pull-ins | physio | 3 | 0 | 0 | 0 | ✅ | ⏳ not yet verified |
-| B | 2 | Banded toe taps | physio | 1 | 0 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| B | 2 | Banded clamshell | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| B | 2 | Side plank from knees | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| B | 3 | Copenhagen plank, bent knee | physio | 1 | 0 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| B | 3 | Full side plank | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| B | 3 | Single-leg bridge | added | 0 | 1 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| B | 4 | Side plank with top-leg lift | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| B | 4 | Single-leg bridge with march | added | 0 | 1 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| B | 4 | Long-lever Copenhagen | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 1 | Single-leg stand at a mirror | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 1 | Split-stance weight shifts | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 1 | Low step-up | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 2 | Curtsy lunge using the wall | physio | 4 | 0 | 0 | 0 | ✅ | ⏳ not yet verified |
-| C | 2 | Higher step-up with 3 s lowering | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 2 | Supported single-leg RDL | added | 0 | 1 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| C | 2 | Standing banded march | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 3 | Single-leg squat to box | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 3 | Slow reverse lunge | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 3 | Lateral step-down | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 4 | Single-leg RDL with kettlebell | added | 0 | 1 | 0 | 0 | ❌ 1 | ⏳ not yet verified |
-| C | 4 | Bulgarian split squat | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| C | 4 | Higher lateral step-down | added | 0 | 0 | 0 | 0 | ❌ 0 | ⏳ not yet verified |
-| extra | – | Ts, Ys, Is with 3 kg | physio | 2 | 0 | 0 | 0 | ❌ 2 | ⏳ not yet verified |
+| M | – | Puppy pose — middle and sides | physio | 0 | 0 | 3 | 0 | ✅ | ✅ Solstice Physiotherapy |
+| M | – | Half-kneeling hip flexor stretch | physio | 4 | 0 | 0 | 0 | ✅ | ✅ Cara Giusti, PT, DPT |
+| M | – | Adductor rock-back | physio | 1 | 0 | 2 | 0 | ✅ | ✅ E3 Rehab Exercise Library |
+| M | – | 90/90 hip drill with small weight | physio | 1 | 0 | 3 (3 secondary) | 0 | ✅ | ✅ Dr. Jacob |
+| M | – | Lat rocks on the roller | physio | 0 | 0 | 3 | 0 | ✅ | ✅ 901 Physical Therapy |
+| M | – | Thread the needle with the roller | physio | 0 | 0 | 3 | 0 | ✅ | ✅ Rehab My Patient |
+| A | 1 | Core retraining breathing | physio | 6 | 0 | 0 | 0 | ✅ | ✅ LPI Physical Therapy |
+| A | 1 | Heel slides | added | 0 | 0 | 3 | 0 | ✅ | ✅ Dr. Dawn Thomas Physical Therapy |
+| A | 1 | Bent-knee fallouts | added | 0 | 0 | 3 | 0 | ✅ | ✅ The Physios Sheffield |
+| A | 2 | Bent-knee leg lift | physio | 6 | 0 | 0 | 0 | ✅ | ✅ Rehab My Patient |
+| A | 2 | Dead bug (legs only) | added | 0 | 0 | 3 | 0 | ✅ | ✅ Rehab My Patient |
+| A | 2 | Curl-up with deep-core draw-in | added | 0 | 0 | 3 (2 secondary) | 0 | ✅ | ✅ Prime Health Co. ⚠️ |
+| A | 3 | Leg extension | physio | 4 | 0 | 0 | 0 | ✅ | ✅ Mammoth Physio |
+| A | 3 | Bent-knee toe tap with weighted arms overhead | physio | 3 | 0 | 0 | 0 | ✅ | ✅ The Physios Sheffield |
+| A | 3 | Plank | physio | 1 | 0 | 3 | 0 | ✅ | ✅ Release Physical Therapy Washington DC |
+| A | 3 | Full dead bug | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
+| A | 3 | Bird dog | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
+| A | 4 | Overhead reach on the bench, 5 kg | physio | 0 | 0 | 3 (1 secondary) | 0 | ✅ | ✅ The Physio Fix |
+| A | 4 | Weighted dead bug | added | 0 | 0 | 3 | 0 | ✅ | ✅ Shift Human Performance - Coach Jen Kates ⚠️ |
+| A | 4 | Bear hold | added | 0 | 0 | 3 (3 secondary) | 0 | ✅ | ✅ In Motion PT NY |
+| A | 4 | Banded Pallof press | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
+| B | 1 | Lying adductor band pull-ins | physio | 2 | 0 | 1 | 0 | ✅ | ✅ StrongStrides ⚠️ |
+| B | 1 | Side-lying hip abduction | added | 0 | 1 | 3 | 0 | ✅ | ✅ [P]rehab |
+| B | 1 | Clamshell | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
+| B | 2 | Standing adductor band pull-ins | physio | 3 | 0 | 0 | 0 | ✅ | ✅ AskDoctorJo |
+| B | 2 | Banded toe taps | physio | 1 | 0 | 2 | 0 | ✅ | ✅ Malvern Physiotherapy Clinic |
+| B | 2 | Banded clamshell | added | 0 | 0 | 3 | 0 | ✅ | ✅ Rehab My Patient |
+| B | 2 | Side plank from knees | added | 0 | 0 | 3 | 0 | ✅ | ✅ Dr. Carl Baird |
+| B | 3 | Copenhagen plank, bent knee | physio | 1 | 0 | 2 (1 secondary) | 0 | ✅ | ✅ Physio Plus Fitness |
+| B | 3 | Full side plank | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
+| B | 3 | Single-leg bridge | added | 0 | 1 | 3 | 0 | ✅ | ✅ Dr. Carl Baird |
+| B | 4 | Side plank with top-leg lift | added | 0 | 0 | 3 | 0 | ✅ | ✅ Endurance Physio |
+| B | 4 | Single-leg bridge with march | added | 0 | 1 | 3 | 0 | ✅ | ✅ Foundation Chiropractic + Physiotherapy |
+| B | 4 | Long-lever Copenhagen | added | 0 | 0 | 3 (1 secondary) | 0 | ✅ | ✅ Physio Plus Fitness |
+| C | 1 | Single-leg stand at a mirror | added | 0 | 0 | 3 | 0 | ✅ | ✅ Medbridge |
+| C | 1 | Split-stance weight shifts | added | 0 | 0 | 3 | 0 | ✅ | ✅ National Center on Health, Physical Activity and Disability (NCHPAD) ⚠️ |
+| C | 1 | Low step-up | added | 0 | 0 | 3 | 0 | ✅ | ✅ Cornerstone Physiotherapy |
+| C | 2 | Curtsy lunge using the wall | physio | 4 | 0 | 0 | 0 | ✅ | ✅ Injury Prevention ⚠️ |
+| C | 2 | Higher step-up with 3 s lowering | added | 0 | 0 | 3 | 0 | ✅ | ✅ Revo Physiotherapy and Sports Performance |
+| C | 2 | Supported single-leg RDL | added | 0 | 1 | 3 (1 secondary) | 0 | ✅ | ✅ The Barbell Physio |
+| C | 2 | Standing banded march | added | 0 | 0 | 3 (3 secondary) | 0 | ✅ | ✅ Resilience Physical Therapy and Wellness |
+| C | 3 | Single-leg squat to box | added | 0 | 0 | 3 | 0 | ✅ | ✅ The Active Life ⚠️ |
+| C | 3 | Slow reverse lunge | added | 0 | 0 | 3 | 0 | ✅ | ✅ Kyle Sela, Physical Therapist & Strength Coach |
+| C | 3 | Lateral step-down | added | 0 | 0 | 3 | 0 | ✅ | ✅ E3 Rehab Exercise Library |
+| C | 4 | Single-leg RDL with kettlebell | added | 0 | 1 | 3 (1 secondary) | 0 | ✅ | ✅ GRSMcentre |
+| C | 4 | Bulgarian split squat | added | 0 | 0 | 3 (2 secondary) | 0 | ✅ | ✅ Pivotal Motion Physiotherapy - Physiotherapist Newmarket |
+| C | 4 | Higher lateral step-down | added | 0 | 0 | 3 | 0 | ✅ | ✅ Restore Thrive ⚠️ |
+| extra | – | Ts, Ys, Is with 3 kg | physio | 2 | 0 | 2 | 0 | ✅ | ✅ [P]rehab |

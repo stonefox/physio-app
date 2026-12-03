@@ -1,1555 +1,3365 @@
 {
- "schema": 1,
- "globalCues": [
-  "Imagine a string pulling your chest up — all day, not just in exercises.",
-  "Weight: 70% through heels, 20% big toes, 10% little toes."
- ],
- "equipment": {
-  "mat": "Mat",
-  "band": "Resistance band (loop)",
-  "longband": "Long band + anchor point",
-  "roller": "Foam roller",
-  "weight": "Light weight / dumbbell",
-  "kettlebell": "Kettlebell",
-  "bench": "Bench or sturdy chair",
-  "step": "Step or stair",
-  "box": "Box or chair to sit to",
-  "wall": "Wall",
-  "mirror": "Mirror",
-  "towel": "Towel or cushion"
- },
- "exercises": [
-  {
-   "id": "m-puppy",
-   "name": "Puppy pose — middle and sides",
-   "slot": "M",
-   "level": null,
-   "unilateral": false,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "holdSec": [
-     20,
-     30
-    ],
-    "positions": [
-     "middle",
-     "left",
-     "right"
-    ],
-    "text": "Hold middle, then walk hands left, then right — 20–30 s each, 2 rounds"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "m-puppy",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
+  "schema": 1,
+  "globalCues": [
+    "Imagine a string pulling your chest up — all day, not just in exercises.",
+    "Weight: 70% through heels, 20% big toes, 10% little toes."
+  ],
+  "equipment": {
+    "mat": "Mat",
+    "band": "Resistance band (loop)",
+    "longband": "Long band + anchor point",
+    "roller": "Foam roller",
+    "weight": "Light weight / dumbbell",
+    "kettlebell": "Kettlebell",
+    "bench": "Bench or sturdy chair",
+    "step": "Step or stair",
+    "box": "Box or chair to sit to",
+    "wall": "Wall",
+    "mirror": "Mirror",
+    "towel": "Towel or cushion"
   },
-  {
-   "id": "m-hipflexor",
-   "name": "Half-kneeling hip flexor stretch",
-   "slot": "M",
-   "level": null,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "holdSec": [
-     20,
-     30
-    ],
-    "text": "2 × 20–30 s each side"
-   },
-   "equipment": [
-    "mat",
-    [
-     "roller",
-     "towel"
-    ]
-   ],
-   "cues": [
+  "exercises": [
     {
-     "text": "Tuck bum under.",
-     "kind": "physio"
+      "id": "m-puppy",
+      "name": "Puppy pose — middle and sides",
+      "slot": "M",
+      "level": null,
+      "unilateral": false,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "holdSec": [
+          20,
+          30
+        ],
+        "positions": [
+          "middle",
+          "left",
+          "right"
+        ],
+        "text": "Hold middle, then walk hands left, then right — 20–30 s each, 2 rounds"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Start with shoulders over wrists and hips in line with knees.",
+          "kind": "researched"
+        },
+        {
+          "text": "Press hands down and forward while the hips go back — opposite directions.",
+          "kind": "researched"
+        },
+        {
+          "text": "Breathe normally and feel it along the spine.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Start with shoulders over wrists and hips in line with knees.",
+          "url": "https://www.healthlinkbc.ca/healthwise/yoga-extended-puppy-pose",
+          "publisher": "HealthLink BC",
+          "quote": "Align your body so that your shoulders are directly above your wrists and your hips are in line with your knees.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Press hands down and forward while the hips go back — opposite directions.",
+          "url": "https://www.healthlinkbc.ca/healthwise/yoga-extended-puppy-pose",
+          "publisher": "HealthLink BC",
+          "quote": "By moving your arms and hips in opposite directions",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Breathe normally and feel it along the spine.",
+          "url": "https://www.healthlinkbc.ca/healthwise/yoga-extended-puppy-pose",
+          "publisher": "HealthLink BC",
+          "quote": "In this position, breathe normally and feel the stretch in your spine.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=WJBuJPdB3sQ",
+        "title": "Puppy pose tutorial",
+        "channel": "Solstice Physiotherapy",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "m-puppy",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
     },
     {
-     "text": "Roller or towel under the shin and push into it.",
-     "kind": "physio"
+      "id": "m-hipflexor",
+      "name": "Half-kneeling hip flexor stretch",
+      "slot": "M",
+      "level": null,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "holdSec": [
+          20,
+          30
+        ],
+        "text": "2 × 20–30 s each side"
+      },
+      "equipment": [
+        "mat",
+        [
+          "roller",
+          "towel"
+        ]
+      ],
+      "cues": [
+        {
+          "text": "Tuck bum under.",
+          "kind": "physio"
+        },
+        {
+          "text": "Roller or towel under the shin and push into it.",
+          "kind": "physio"
+        },
+        {
+          "text": "Don't arch your back.",
+          "kind": "physio"
+        },
+        {
+          "text": "Reach up.",
+          "kind": "physio"
+        }
+      ],
+      "cueSources": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=F55tzqJggAY",
+        "title": "Half Kneeling Hip Flexor Stretch | B3 Physical Therapy",
+        "channel": "Cara Giusti, PT, DPT",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "m-hipflexor",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
     },
     {
-     "text": "Don't arch your back.",
-     "kind": "physio"
+      "id": "m-addrock",
+      "name": "Adductor rock-back",
+      "aka": "Four-point kneeling squat",
+      "slot": "M",
+      "level": null,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 slow rocks each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Rock back and forth.",
+          "kind": "physio"
+        },
+        {
+          "text": "Start with your hip right above the kneeling knee, then sit back slowly.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep hips and shoulders lined up.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Start with your hip right above the kneeling knee, then sit back slowly.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-adductor-rockback-exercise",
+          "publisher": "Physitrack exercise library",
+          "quote": "Starting with your hip directly above your grounded knee, slowly move your buttocks back towards your heel.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep hips and shoulders lined up.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-adductor-rockback-exercise",
+          "publisher": "Physitrack exercise library",
+          "quote": "Ensure that the hips and shoulders are lined up in each position",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=EfoutrDC5tY",
+        "title": "Adductor Rock Back Stretch",
+        "channel": "E3 Rehab Exercise Library",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "m-addrock",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
     },
     {
-     "text": "Reach up.",
-     "kind": "physio"
+      "id": "m-9090",
+      "name": "90/90 hip drill with small weight",
+      "slot": "M",
+      "level": null,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 1,
+        "reps": [
+          5,
+          5
+        ],
+        "text": "5 each side"
+      },
+      "drawBoost": {
+        "ifNotSeenInSessions": 2,
+        "weight": 3,
+        "why": "Physio: every other day"
+      },
+      "equipment": [
+        "mat",
+        "weight"
+      ],
+      "cues": [
+        {
+          "text": "Reach the weight out.",
+          "kind": "physio"
+        },
+        {
+          "text": "Keep your spine tall.",
+          "kind": "researched"
+        },
+        {
+          "text": "Lead with your chest; don't round your back.",
+          "kind": "researched"
+        },
+        {
+          "text": "Shoulders relaxed and away from your ears.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Keep your spine tall.",
+          "url": "https://www.onepeloton.com/en-AU/blog/90-90-stretch",
+          "publisher": "Peloton (instructor)",
+          "quote": "Keep your spine tall.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Lead with your chest; don't round your back.",
+          "url": "https://www.onepeloton.com/en-AU/blog/90-90-stretch",
+          "publisher": "Peloton (instructor)",
+          "quote": "Lead with your chest. Make sure not to round your back.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Shoulders relaxed and away from your ears.",
+          "url": "https://www.onepeloton.com/en-AU/blog/90-90-stretch",
+          "publisher": "Peloton (instructor)",
+          "quote": "Keep your shoulders relaxed and down away from your ears.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Ot6EsGs1Wj8",
+        "title": "Hip Mobility - The 90/90 Transition - Guided by Dr. Jacob, DPT",
+        "channel": "Dr. Jacob",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "m-9090",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "m-latrock",
+      "name": "Lat rocks on the roller",
+      "slot": "M",
+      "level": null,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 rocks each side"
+      },
+      "equipment": [
+        "mat",
+        "roller"
+      ],
+      "cues": [
+        {
+          "text": "Sit the hips back towards your heels as you roll forward.",
+          "kind": "researched"
+        },
+        {
+          "text": "Arms straight, head between your arms.",
+          "kind": "researched"
+        },
+        {
+          "text": "Hands closer together deepens the lat stretch.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Sit the hips back towards your heels as you roll forward.",
+          "url": "https://www.hingehealth.com/resources/articles/lat-stretches/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "kneel behind the ball and roll it forward with your hands as you sit your hips back toward your heels",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Arms straight, head between your arms.",
+          "url": "https://www.hingehealth.com/resources/articles/lat-stretches/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Keep your arms straight and your head between your arms, feeling a stretch along your sides and shoulders.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Hands closer together deepens the lat stretch.",
+          "url": "https://www.hingehealth.com/resources/articles/lat-stretches/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Bringing your hands closer together can help deepen the stretch for your lats",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=M0ayZzcWo5U",
+        "title": "Shoulder/thoracic Kneeling Lat Stretch with Lift using foam roll",
+        "channel": "901 Physical Therapy",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "m-latrock",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "m-thread",
+      "name": "Thread the needle with the roller",
+      "slot": "M",
+      "level": null,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat",
+        "roller"
+      ],
+      "cues": [
+        {
+          "text": "Hands under shoulders to start.",
+          "kind": "researched"
+        },
+        {
+          "text": "Reach under to the opposite side and let the shoulder lower to the floor.",
+          "kind": "researched"
+        },
+        {
+          "text": "Let your chest and head rotate with it.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Hands under shoulders to start.",
+          "url": "https://www.hingehealth.com/resources/articles/thread-the-needle/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "hands directly under your shoulders",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Reach under to the opposite side and let the shoulder lower to the floor.",
+          "url": "https://www.hingehealth.com/resources/articles/thread-the-needle/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "reach it underneath your stomach to your opposite side, as you let your shoulder lower toward the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Let your chest and head rotate with it.",
+          "url": "https://www.hingehealth.com/resources/articles/thread-the-needle/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Allow your chest and head to rotate",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=JRn5zdWO-Og",
+        "title": "Foam roller thread the needle thoracic rotation",
+        "channel": "Rehab My Patient",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "m-thread",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-breathing",
+      "name": "Core retraining breathing",
+      "slot": "A",
+      "level": 1,
+      "unilateral": false,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 slow breaths"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Hands on ribs to feel rib position.",
+          "kind": "physio"
+        },
+        {
+          "text": "Ribs wide — \"think breathe in and hold it\".",
+          "kind": "physio"
+        },
+        {
+          "text": "Hip bones together.",
+          "kind": "physio"
+        },
+        {
+          "text": "\"Keep the circle open\".",
+          "kind": "physio"
+        },
+        {
+          "text": "\"Just do it less\".",
+          "kind": "physio"
+        },
+        {
+          "text": "Neck neutral (or on a pillow).",
+          "kind": "physio"
+        }
+      ],
+      "cueSources": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=NpKUTBEI27k",
+        "title": "Diaphragmatic Breathing #ribcage #breath #ribs #inhale #exhale",
+        "channel": "LPI Physical Therapy",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-breathing",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-heelslide",
+      "name": "Heel slides",
+      "slot": "A",
+      "level": 1,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 slow slides each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Belly button in towards the spine.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep the muscles tight the whole time.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep the sole of your foot on the floor as it slides.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Belly button in towards the spine.",
+          "url": "https://www.columbiadoctors.org/health-library/multimedia/pelvic-tilt-heel-slide/",
+          "publisher": "ColumbiaDoctors health library",
+          "quote": "Pull your belly button in toward your spine.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep the muscles tight the whole time.",
+          "url": "https://www.columbiadoctors.org/health-library/multimedia/pelvic-tilt-heel-slide/",
+          "publisher": "ColumbiaDoctors health library",
+          "quote": "Try to keep the muscles tight while you do the exercise.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep the sole of your foot on the floor as it slides.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-heel-slides-exercise",
+          "publisher": "Physitrack exercise library",
+          "quote": "Move your foot forwards and then backwards keeping the sole of your foot on the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=kNe7qITxG48",
+        "title": "Heel Slides for Core Stability | Beginner Exercise for Lower Back Pain",
+        "channel": "Dr. Dawn Thomas Physical Therapy",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-heelslide",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-fallout",
+      "name": "Bent-knee fallouts",
+      "slot": "A",
+      "level": 1,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Hands on your lower tummy, just inside the hip bones.",
+          "kind": "researched"
+        },
+        {
+          "text": "Let one knee fall out slowly — back and pelvis don't move.",
+          "kind": "researched"
+        },
+        {
+          "text": "Control it on the way back up.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Hands on your lower tummy, just inside the hip bones.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-bent-knee-fall-out-exercise",
+          "publisher": "Physitrack exercise library",
+          "quote": "Place your hands on your lower tummy, just inside your hip bones.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Let one knee fall out slowly — back and pelvis don't move.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-bent-knee-fall-out-exercise",
+          "publisher": "Physitrack exercise library",
+          "quote": "Allow one knee to slowly fall out to the side. Do not allow your back or pelvis to move.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Control it on the way back up.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-bent-knee-fall-out-exercise",
+          "publisher": "Physitrack exercise library",
+          "quote": "Control the movement as you bring the knee back up to the starting position.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=IfLSO1vGPO0",
+        "title": "Bent Knee Fall Outs Exercise | Level 1 | The Physios",
+        "channel": "The Physios Sheffield",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-fallout",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-bklift",
+      "name": "Bent-knee leg lift",
+      "slot": "A",
+      "level": 2,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Hands on ribs to feel rib position.",
+          "kind": "physio"
+        },
+        {
+          "text": "Ribs wide — \"think breathe in and hold it\".",
+          "kind": "physio"
+        },
+        {
+          "text": "Hip bones together.",
+          "kind": "physio"
+        },
+        {
+          "text": "\"Keep the circle open\".",
+          "kind": "physio"
+        },
+        {
+          "text": "\"Just do it less\".",
+          "kind": "physio"
+        },
+        {
+          "text": "Neck neutral (or on a pillow).",
+          "kind": "physio"
+        }
+      ],
+      "cueSources": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=6zbn_n741l8",
+        "title": "Leg Lift with Bent Knees",
+        "channel": "Rehab My Patient",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-bklift",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-deadbug-legs",
+      "name": "Dead bug (legs only)",
+      "slot": "A",
+      "level": 2,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Back stays flat on the floor — don't let it arch up.",
+          "kind": "researched"
+        },
+        {
+          "text": "Only lower as far as you can keep your back flat.",
+          "kind": "researched"
+        },
+        {
+          "text": "Squeeze your abs to flatten the low back first.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Back stays flat on the floor — don't let it arch up.",
+          "url": "https://www.hingehealth.com/resources/articles/deadbug/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your back flat on the floor (don’t let it arch up) and focus on keeping your core muscles tight",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Only lower as far as you can keep your back flat.",
+          "url": "https://www.hingehealth.com/resources/articles/deadbug/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Only go as far as what’s comfortable for you while you’re still able to keep your back flat on the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Squeeze your abs to flatten the low back first.",
+          "url": "https://www.hingehealth.com/resources/articles/posterior-pelvic-tilt/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Squeeze your abdominal muscles to flatten your low back against the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=gA8NWz4hEwA",
+        "title": "Dead Bug - Legs Only",
+        "channel": "Rehab My Patient",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-deadbug-legs",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-curlup",
+      "name": "Curl-up with deep-core draw-in",
+      "slot": "A",
+      "level": 2,
+      "unilateral": false,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "holdSec": [
+          5,
+          5
+        ],
+        "text": "Draw in first, then 2 × 8–10 curl-ups with a 5 s hold"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "One hand under the natural arch of your low back.",
+          "kind": "researched"
+        },
+        {
+          "text": "Gaze up with a slight chin tuck — don't look at your toes.",
+          "kind": "researched"
+        },
+        {
+          "text": "If your low back lifts off your hand, the core has switched off.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "One hand under the natural arch of your low back.",
+          "url": "https://www.tomsguide.com/wellness/workouts/stop-doing-100s-of-sit-ups-to-build-strong-stable-abs-mcgill-curl-ups-are-elite-and-heres-how-to-do-them",
+          "publisher": "Tom's Guide",
+          "quote": "Place the other hand beneath the natural arch of your lower back",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Gaze up with a slight chin tuck — don't look at your toes.",
+          "url": "https://library.theprehabguys.com/vimeo-video/curl-up-mcgill/",
+          "publisher": "The Prehab Guys (physical therapists)",
+          "quote": "Avoid looking towards your toes as you perform this exercise, keep your gaze upwards while performing a slight chin tuck.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "If your low back lifts off your hand, the core has switched off.",
+          "url": "https://www.tomsguide.com/wellness/workouts/stop-doing-100s-of-sit-ups-to-build-strong-stable-abs-mcgill-curl-ups-are-elite-and-heres-how-to-do-them",
+          "publisher": "Tom's Guide",
+          "quote": "If you feel your lower back lifting away from your hand, it’s a sign you’re not properly engaging your core",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=I_drRVYlHbc",
+        "title": "The McGill Curl-Up",
+        "channel": "Prime Health Co.",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-curlup",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-legext",
+      "name": "Leg extension",
+      "slot": "A",
+      "level": 3,
+      "unilateral": true,
+      "source": "physio",
+      "progressionOf": "a-bklift",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Ribs wide — \"think breathe in and hold it\".",
+          "kind": "physio"
+        },
+        {
+          "text": "Hip bones together.",
+          "kind": "physio"
+        },
+        {
+          "text": "\"Keep the circle open\".",
+          "kind": "physio"
+        },
+        {
+          "text": "\"Just do it less\".",
+          "kind": "physio"
+        }
+      ],
+      "cueSources": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=n8NXv3IJlxs",
+        "title": "Supine Leg Extension with Core Activation",
+        "channel": "Mammoth Physio",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-legext",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-toetap-overhead",
+      "name": "Bent-knee toe tap with weighted arms overhead",
+      "slot": "A",
+      "level": 3,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat",
+        "weight"
+      ],
+      "cues": [
+        {
+          "text": "Ribs wide — \"think breathe in and hold it\".",
+          "kind": "physio"
+        },
+        {
+          "text": "Hip bones together.",
+          "kind": "physio"
+        },
+        {
+          "text": "\"Just do it less\".",
+          "kind": "physio"
+        }
+      ],
+      "cueSources": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=kSd-hUTMaAg",
+        "title": "Dead Bug Toe Taps | Level 2 | The Physio",
+        "channel": "The Physios Sheffield",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-toetap-overhead",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-plank",
+      "name": "Plank",
+      "slot": "A",
+      "level": 3,
+      "unilateral": false,
+      "source": "physio",
+      "dose": {
+        "rounds": 2,
+        "holdSec": [
+          20,
+          30
+        ],
+        "text": "2 × 20–30 s"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Shift weight over shoulders.",
+          "kind": "physio"
+        },
+        {
+          "text": "Straight line from the back of your head to your heels.",
+          "kind": "researched"
+        },
+        {
+          "text": "Squeeze core and glutes.",
+          "kind": "researched"
+        },
+        {
+          "text": "Hips don't dip or pop up.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Straight line from the back of your head to your heels.",
+          "url": "https://www.hingehealth.com/resources/articles/plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Your body should form a straight line from the back of your head to your heels",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Squeeze core and glutes.",
+          "url": "https://www.hingehealth.com/resources/articles/plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "squeezing the muscles in your core and glutes to keep you in alignment.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Hips don't dip or pop up.",
+          "url": "https://www.hingehealth.com/resources/articles/plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Don’t let your hips dip toward the floor or pop up in the air.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=GQE8ASRA7t0",
+        "title": "Front Plank Exercise for Core & Low Back",
+        "channel": "Release Physical Therapy Washington DC",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-plank",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-deadbug",
+      "name": "Full dead bug",
+      "slot": "A",
+      "level": 3,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Back stays flat on the floor — don't let it arch up.",
+          "kind": "researched"
+        },
+        {
+          "text": "Only lower as far as you can keep your back flat.",
+          "kind": "researched"
+        },
+        {
+          "text": "Breathe out on the hard part.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Back stays flat on the floor — don't let it arch up.",
+          "url": "https://www.hingehealth.com/resources/articles/deadbug/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your back flat on the floor (don’t let it arch up) and focus on keeping your core muscles tight",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Only lower as far as you can keep your back flat.",
+          "url": "https://www.hingehealth.com/resources/articles/deadbug/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Only go as far as what’s comfortable for you while you’re still able to keep your back flat on the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Breathe out on the hard part.",
+          "url": "https://www.hingehealth.com/resources/articles/pregnancy-safe-core-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Try to exhale during the exertion part of a core exercise.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=GbSC02oU3To",
+        "title": "How to Do a Dead Bug: A Guide from Physical Therapists",
+        "channel": "Hinge Health",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-deadbug",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-birddog",
+      "name": "Bird dog",
+      "slot": "A",
+      "level": 3,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Hands under shoulders, knees under hips.",
+          "kind": "researched"
+        },
+        {
+          "text": "Imagine balancing a cup of water on your back.",
+          "kind": "researched"
+        },
+        {
+          "text": "Arm, back and leg form one straight line.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Hands under shoulders, knees under hips.",
+          "url": "https://www.hingehealth.com/resources/articles/bird-dog/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "with your hands below your shoulders, and your knees directly under your hips.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Imagine balancing a cup of water on your back.",
+          "url": "https://www.hingehealth.com/resources/articles/bird-dog/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Look at the floor and imagine balancing a cup of water on your back as you hold this position",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Arm, back and leg form one straight line.",
+          "url": "https://www.hingehealth.com/resources/articles/bird-dog/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Your leg and arm should form a straight line with your back.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=xEDnlOxeJH4",
+        "title": "How to Do the Bird Dog Exercise: A Guide from Physical Therapists",
+        "channel": "Hinge Health",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-birddog",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-overhead-bench",
+      "name": "Overhead reach on the bench, 5 kg",
+      "slot": "A",
+      "level": 4,
+      "unilateral": false,
+      "source": "physio",
+      "dose": {
+        "rounds": 3,
+        "reps": [
+          8,
+          8
+        ],
+        "text": "3 × 8"
+      },
+      "equipment": [
+        "bench",
+        "weight"
+      ],
+      "cues": [
+        {
+          "text": "Lower the weight behind your head with arms almost straight.",
+          "kind": "researched"
+        },
+        {
+          "text": "Neck relaxed, chin tucked, abs on so your back doesn't arch.",
+          "kind": "researched"
+        },
+        {
+          "text": "Breathe out on the hard part.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Lower the weight behind your head with arms almost straight.",
+          "url": "https://www.strengthlog.com/dumbbell-pullover",
+          "publisher": "StrengthLog",
+          "quote": "Lower the dumbbell down behind your head, while keeping your arms almost completely straight, just with a slight bend in the elbows.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Neck relaxed, chin tucked, abs on so your back doesn't arch.",
+          "url": "https://www.hingehealth.com/resources/articles/how-to-use-a-foam-roller/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Keep your neck relaxed, your chin tucked, and your abs engaged so you don’t arch your back over the roller.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Breathe out on the hard part.",
+          "url": "https://www.hingehealth.com/resources/articles/pregnancy-safe-core-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Try to exhale during the exertion part of a core exercise.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=nKug8rc2n-M",
+        "title": "Bench Lat Pullover",
+        "channel": "The Physio Fix",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-overhead-bench",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-deadbug-weighted",
+      "name": "Weighted dead bug",
+      "slot": "A",
+      "level": 4,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat",
+        "weight"
+      ],
+      "cues": [
+        {
+          "text": "Back stays flat on the floor — don't let it arch up.",
+          "kind": "researched"
+        },
+        {
+          "text": "Only lower as far as you can keep your back flat.",
+          "kind": "researched"
+        },
+        {
+          "text": "Breathe out on the hard part.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Back stays flat on the floor — don't let it arch up.",
+          "url": "https://www.hingehealth.com/resources/articles/deadbug/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your back flat on the floor (don’t let it arch up) and focus on keeping your core muscles tight",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Only lower as far as you can keep your back flat.",
+          "url": "https://www.hingehealth.com/resources/articles/deadbug/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Only go as far as what’s comfortable for you while you’re still able to keep your back flat on the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Breathe out on the hard part.",
+          "url": "https://www.hingehealth.com/resources/articles/pregnancy-safe-core-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Try to exhale during the exertion part of a core exercise.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=oSExv5Iiu80",
+        "title": "Dead Bug with Dumbbell",
+        "channel": "Shift Human Performance - Coach Jen Kates",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-deadbug-weighted",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-bear",
+      "name": "Bear hold",
+      "slot": "A",
+      "level": 4,
+      "unilateral": false,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "holdSec": [
+          20,
+          30
+        ],
+        "text": "2 × 20–30 s"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Knees hover just 1–2 inches off the floor.",
+          "kind": "researched"
+        },
+        {
+          "text": "Neutral spine — low back doesn't arch or round.",
+          "kind": "researched"
+        },
+        {
+          "text": "Push the floor away; hips level with shoulders.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Knees hover just 1–2 inches off the floor.",
+          "url": "https://www.onepeloton.com/blog/bear-plank",
+          "publisher": "Peloton (instructor)",
+          "quote": "slowly lift your knees off the floor, bringing them about 1–2 inches above the ground.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Neutral spine — low back doesn't arch or round.",
+          "url": "https://www.onepeloton.com/blog/bear-plank",
+          "publisher": "Peloton (instructor)",
+          "quote": "Ensure your spine stays in a neutral position—don’t let your lower back arch or round excessively.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Push the floor away; hips level with shoulders.",
+          "url": "https://www.onepeloton.com/blog/bear-plank",
+          "publisher": "Peloton (instructor)",
+          "quote": "pushing the floor away from you. Keep your hips stable and level with your shoulders.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=tdyX_gNTOz0",
+        "title": "Bear Crawl Hold",
+        "channel": "In Motion PT NY",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-bear",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "a-pallof",
+      "name": "Banded Pallof press",
+      "slot": "A",
+      "level": 4,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side (band anchored to your side)"
+      },
+      "equipment": [
+        "longband"
+      ],
+      "cues": [
+        {
+          "text": "Press hands straight away from your belly.",
+          "kind": "researched"
+        },
+        {
+          "text": "Don't let the band pull your hands towards the anchor.",
+          "kind": "researched"
+        },
+        {
+          "text": "Abs on to keep the torso steady.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Press hands straight away from your belly.",
+          "url": "https://www.hingehealth.com/resources/articles/pallof-press/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "straighten your arms out in front of you by moving your hands directly away from your belly",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Don't let the band pull your hands towards the anchor.",
+          "url": "https://www.hingehealth.com/resources/articles/pallof-press/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "without letting the band pull your hands towards the door.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Abs on to keep the torso steady.",
+          "url": "https://www.hingehealth.com/resources/articles/pallof-press/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Make sure to engage the abdominal muscles to keep your torso steady.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=n8ZZG9gElhs",
+        "title": "How to Do a Pallof Press: A Guide from Physical Therapists",
+        "channel": "Hinge Health",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "a-pallof",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-add-lying",
+      "name": "Lying adductor band pull-ins",
+      "slot": "B",
+      "level": 1,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 3,
+        "reps": [
+          8,
+          8
+        ],
+        "holdSec": [
+          3,
+          3
+        ],
+        "text": "3 × 8 each side, 3 s hold"
+      },
+      "equipment": [
+        "mat",
+        "longband"
+      ],
+      "cues": [
+        {
+          "text": "Heel to heel, hold 3 s.",
+          "kind": "physio"
+        },
+        {
+          "text": "You have to feel the muscle belly.",
+          "kind": "physio"
+        },
+        {
+          "text": "Build the squeeze slowly, then hold.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Build the squeeze slowly, then hold.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Slowly increase the pressure of your leg against the pillow, holding for a few seconds.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=3mq9hqHeatE",
+        "title": "Adductor Band Supine",
+        "channel": "StrongStrides",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-add-lying",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-abduction",
+      "name": "Side-lying hip abduction",
+      "slot": "B",
+      "level": 1,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Roll the top hip slightly forward.",
+          "kind": "own"
+        },
+        {
+          "text": "Legs straight, feet stacked.",
+          "kind": "researched"
+        },
+        {
+          "text": "Lift towards the ceiling with the leg straight and hips stacked.",
+          "kind": "researched"
+        },
+        {
+          "text": "Squeeze the hip and bum as you hold at the top.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Legs straight, feet stacked.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Keep your legs straight and stack your feet on top of one another.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Lift towards the ceiling with the leg straight and hips stacked.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Lift your top leg toward the ceiling while keeping your leg straight and hip stacked.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Squeeze the hip and bum as you hold at the top.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on squeezing the hip and butt muscles as you hold at the top.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=-rDiQXjeXO0",
+        "title": "Foolproof Guide to Side Lying Hip Abduction",
+        "channel": "[P]rehab",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-abduction",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-clam",
+      "name": "Clamshell",
+      "slot": "B",
+      "level": 1,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Stack hips and knees on top of each other.",
+          "kind": "researched"
+        },
+        {
+          "text": "Feet together; lift the top knee only as high as you can without your low back rotating.",
+          "kind": "researched"
+        },
+        {
+          "text": "Limit the lift if your back starts to roll.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Stack hips and knees on top of each other.",
+          "url": "https://www.hingehealth.com/resources/articles/clamshell/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Stack your hips and knees on top of each other while bending your knees toward your chest.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Feet together; lift the top knee only as high as you can without your low back rotating.",
+          "url": "https://www.hingehealth.com/resources/articles/clamshell/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Keeping your feet together, lift your top knee toward the ceiling as high as you feel comfortable without rotating your low back.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Limit the lift if your back starts to roll.",
+          "url": "https://www.hingehealth.com/resources/articles/clamshell/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Limit how far you lift your top knee toward the ceiling.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=gFyIjunfbbg",
+        "title": "How to Do the Clamshell Exercise",
+        "channel": "Hinge Health",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-clam",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-add-standing",
+      "name": "Standing adductor band pull-ins",
+      "slot": "B",
+      "level": 2,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 3,
+        "reps": [
+          8,
+          8
+        ],
+        "holdSec": [
+          3,
+          3
+        ],
+        "text": "3 × 8 each side, 3 s hold"
+      },
+      "equipment": [
+        "longband"
+      ],
+      "progressionNote": "Bands progress yellow → red → green.",
+      "cues": [
+        {
+          "text": "Heel to heel, hold 3 s.",
+          "kind": "physio"
+        },
+        {
+          "text": "You have to feel the muscle belly.",
+          "kind": "physio"
+        },
+        {
+          "text": "Bands progress yellow → red → green.",
+          "kind": "physio"
+        }
+      ],
+      "cueSources": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Vce3tIYpzhc",
+        "title": "Standing Hip Adduction with Resistive Band - Ask Doctor Jo",
+        "channel": "AskDoctorJo",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-add-standing",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-toetaps",
+      "name": "Banded toe taps",
+      "slot": "B",
+      "level": 2,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 3,
+        "reps": [
+          8,
+          8
+        ],
+        "text": "3 × 8 each side"
+      },
+      "equipment": [
+        "band"
+      ],
+      "cues": [
+        {
+          "text": "Must feel bum.",
+          "kind": "physio"
+        },
+        {
+          "text": "Keep your hips level — don't let them tilt.",
+          "kind": "researched"
+        },
+        {
+          "text": "Toes point forward, not up to the ceiling.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Keep your hips level — don't let them tilt.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your hips from tilting as you stand on one leg to really target your gluteus medius",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Toes point forward, not up to the ceiling.",
+          "url": "https://www.hingehealth.com/resources/articles/standing-side-leg-raise/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "keeping your leg straight and toes pointed forward (not turned up toward the ceiling).",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=f3Z9xKXxQt4",
+        "title": "Glute activation and toe taps using resistance bands",
+        "channel": "Malvern Physiotherapy Clinic",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-toetaps",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-clam-banded",
+      "name": "Banded clamshell",
+      "slot": "B",
+      "level": 2,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat",
+        "band"
+      ],
+      "cues": [
+        {
+          "text": "Stack hips and knees on top of each other.",
+          "kind": "researched"
+        },
+        {
+          "text": "Feet together; lift the top knee only as high as you can without your low back rotating.",
+          "kind": "researched"
+        },
+        {
+          "text": "Squeeze hip and bum as you hold.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Stack hips and knees on top of each other.",
+          "url": "https://www.hingehealth.com/resources/articles/clamshell/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Stack your hips and knees on top of each other while bending your knees toward your chest.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Feet together; lift the top knee only as high as you can without your low back rotating.",
+          "url": "https://www.hingehealth.com/resources/articles/clamshell/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Keeping your feet together, lift your top knee toward the ceiling as high as you feel comfortable without rotating your low back.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Squeeze hip and bum as you hold.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on squeezing your hip and butt muscles as you hold your leg up.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=MYosRQfFs6A",
+        "title": "Banded Clamshell | Band | Strength and Conditioning Exercises",
+        "channel": "Rehab My Patient",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-clam-banded",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-sideplank-knees",
+      "name": "Side plank from knees",
+      "slot": "B",
+      "level": 2,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "holdSec": [
+          20,
+          30
+        ],
+        "text": "2 × 20–30 s each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Forearm flat, elbow right under your shoulder.",
+          "kind": "researched"
+        },
+        {
+          "text": "Push knees and forearm into the ground to lift the hips.",
+          "kind": "researched"
+        },
+        {
+          "text": "Gaze forward to keep your neck neutral.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Forearm flat, elbow right under your shoulder.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Place your forearm flat on the ground, under your shoulder.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Push knees and forearm into the ground to lift the hips.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "pushing your knees and forearm into the ground as you lift your hips toward the ceiling.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Gaze forward to keep your neck neutral.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Try to gaze forward to help keep your neck in a neutral position.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=ribtncUfriU",
+        "title": "The Kneeling Side Plank | Beginner Side Plank Variation",
+        "channel": "Dr. Carl Baird",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-sideplank-knees",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-copenhagen-bent",
+      "name": "Copenhagen plank, bent knee",
+      "slot": "B",
+      "level": 3,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 1,
+        "reps": [
+          5,
+          8
+        ],
+        "text": "5–8 reps each side: fast up, 3 s down, 2 s hold"
+      },
+      "equipment": [
+        "mat",
+        "bench"
+      ],
+      "cues": [
+        {
+          "text": "Fast up, 3 s down, 2 s hold.",
+          "kind": "physio"
+        },
+        {
+          "text": "Body in a straight line — hips don't sag or hike.",
+          "kind": "researched"
+        },
+        {
+          "text": "Brace, then lift the bottom hip until you're in a straight line.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Body in a straight line — hips don't sag or hike.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-copenhagen-plank",
+          "publisher": "Physitrack exercise library",
+          "quote": "Keep the body in a straight line, engage the core, and avoid sagging or lifting the hips.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Brace, then lift the bottom hip until you're in a straight line.",
+          "url": "https://www.strengthlog.com/copenhagen-plank/",
+          "publisher": "StrengthLog",
+          "quote": "Engage your core and lift your bottom hip off the ground so your body forms a straight line.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=nhGK-DxiGBE",
+        "title": "Short Lever Adductor Copenhagen Plank  | Step-by-Step Tutorial",
+        "channel": "Physio Plus Fitness",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-copenhagen-bent",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-sideplank",
+      "name": "Full side plank",
+      "slot": "B",
+      "level": 3,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "holdSec": [
+          20,
+          30
+        ],
+        "text": "2 × 20–30 s each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Forearm flat, elbow right under your shoulder.",
+          "kind": "researched"
+        },
+        {
+          "text": "Push the hips up to the ceiling without rotating them.",
+          "kind": "researched"
+        },
+        {
+          "text": "Gaze forward to keep your neck neutral.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Forearm flat, elbow right under your shoulder.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Place your forearm flat on the ground, under your shoulder.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Push the hips up to the ceiling without rotating them.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Push through your feet and forearm to lift your hips up toward the ceiling. Avoid rotating your hips.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Gaze forward to keep your neck neutral.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Try to gaze forward to help keep your neck in a neutral position.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=qbuqsJ9CuQA",
+        "title": "How to do a Side Plank: A Guide from Physical Therapists",
+        "channel": "Hinge Health",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-sideplank",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-slbridge",
+      "name": "Single-leg bridge",
+      "slot": "B",
+      "level": 3,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
+          "kind": "own"
+        },
+        {
+          "text": "Push through one foot to lift the hips.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep the hips up level with your shoulders.",
+          "kind": "researched"
+        },
+        {
+          "text": "Squeeze your bum at the top.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Push through one foot to lift the hips.",
+          "url": "https://www.hingehealth.com/resources/articles/glute-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Push through one foot to lift your hips off the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep the hips up level with your shoulders.",
+          "url": "https://www.hingehealth.com/resources/articles/glute-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your hips raised at the height of your shoulders.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Squeeze your bum at the top.",
+          "url": "https://www.hingehealth.com/resources/articles/bridge-exercise/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Squeeze your butt muscles at the top of the move.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=b1zTCyGJXCQ",
+        "title": "Single Leg Glute Bridge Exercise | How To Perform And Common Mistakes",
+        "channel": "Dr. Carl Baird",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-slbridge",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-sideplank-lift",
+      "name": "Side plank with top-leg lift",
+      "slot": "B",
+      "level": 4,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          6,
+          8
+        ],
+        "text": "2 × 6–8 lifts each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Forearm flat, elbow right under your shoulder.",
+          "kind": "researched"
+        },
+        {
+          "text": "Push the hips up to the ceiling without rotating them.",
+          "kind": "researched"
+        },
+        {
+          "text": "Hips up first, then lift the top arm and leg.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Forearm flat, elbow right under your shoulder.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Place your forearm flat on the ground, under your shoulder.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Push the hips up to the ceiling without rotating them.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Push through your feet and forearm to lift your hips up toward the ceiling. Avoid rotating your hips.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Hips up first, then lift the top arm and leg.",
+          "url": "https://www.hingehealth.com/resources/articles/side-plank/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Lift your top arm and leg into the air after raising your hips",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=ZR84WQVhdIE",
+        "title": "Side Plank with Hip Abduction",
+        "channel": "Endurance Physio",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-sideplank-lift",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-slbridge-march",
+      "name": "Single-leg bridge with march",
+      "slot": "B",
+      "level": 4,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 marches each side"
+      },
+      "equipment": [
+        "mat"
+      ],
+      "cues": [
+        {
+          "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
+          "kind": "own"
+        },
+        {
+          "text": "Push through one foot to lift the hips.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep the hips up level with your shoulders.",
+          "kind": "researched"
+        },
+        {
+          "text": "Squeeze your bum at the top.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Push through one foot to lift the hips.",
+          "url": "https://www.hingehealth.com/resources/articles/glute-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Push through one foot to lift your hips off the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep the hips up level with your shoulders.",
+          "url": "https://www.hingehealth.com/resources/articles/glute-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your hips raised at the height of your shoulders.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Squeeze your bum at the top.",
+          "url": "https://www.hingehealth.com/resources/articles/bridge-exercise/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Squeeze your butt muscles at the top of the move.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=KsYwYl13IDc",
+        "title": "Glute Bridge March",
+        "channel": "Foundation Chiropractic + Physiotherapy",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-slbridge-march",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "b-copenhagen-long",
+      "name": "Long-lever Copenhagen",
+      "slot": "B",
+      "level": 4,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 1,
+        "reps": [
+          5,
+          8
+        ],
+        "text": "5–8 reps each side: fast up, 3 s down, 2 s hold"
+      },
+      "equipment": [
+        "mat",
+        "bench"
+      ],
+      "cues": [
+        {
+          "text": "Straight line from your body through the top leg.",
+          "kind": "researched"
+        },
+        {
+          "text": "Body in a straight line — hips don't sag or hike.",
+          "kind": "researched"
+        },
+        {
+          "text": "Bottom leg hangs under the bench or lightly touches for balance.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Straight line from your body through the top leg.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-copenhagen-plank",
+          "publisher": "Physitrack exercise library",
+          "quote": "Lift your hips up so that you have a straight line from your body through to your elevated leg.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Body in a straight line — hips don't sag or hike.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-copenhagen-plank",
+          "publisher": "Physitrack exercise library",
+          "quote": "Keep the body in a straight line, engage the core, and avoid sagging or lifting the hips.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Bottom leg hangs under the bench or lightly touches for balance.",
+          "url": "https://www.strengthlog.com/copenhagen-plank/",
+          "publisher": "StrengthLog",
+          "quote": "Keep your bottom leg off the ground, hanging under the bench or lightly touching it for balance.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=aGuAemGeyvA",
+        "title": "Copenhagen Plank Long lever | Step-by-Step Tutorial",
+        "channel": "Physio Plus Fitness",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "b-copenhagen-long",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": "Only once your physio OKs it."
+    },
+    {
+      "id": "c-slstand",
+      "name": "Single-leg stand at a mirror",
+      "slot": "C",
+      "level": 1,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "holdSec": [
+          30,
+          30
+        ],
+        "text": "2 × 30 s each side — pelvis level"
+      },
+      "equipment": [
+        "mirror"
+      ],
+      "cues": [
+        {
+          "text": "Keep your hips level — don't let them tilt.",
+          "kind": "researched"
+        },
+        {
+          "text": "Lightly touch the wall (or mirror frame) if you need support.",
+          "kind": "researched"
+        },
+        {
+          "text": "Arm by your side makes it harder; reach it out to make it easier.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Keep your hips level — don't let them tilt.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your hips from tilting as you stand on one leg to really target your gluteus medius",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Lightly touch the wall (or mirror frame) if you need support.",
+          "url": "https://www.hingehealth.com/resources/articles/single-leg-balance/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "can make single-leg balance easier by lightly touching a wall for support.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Arm by your side makes it harder; reach it out to make it easier.",
+          "url": "https://www.hingehealth.com/resources/articles/single-leg-stance/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Keep your free arm by your side, rather than reaching it out in front of you. Not having that counterbalance makes the move more challenging.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Wb68ze1oH5c",
+        "title": "How to Do a Single Leg Stance Exercise | 30 Seconds | MedBridge",
+        "channel": "Medbridge",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-slstand",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-splitshift",
+      "name": "Split-stance weight shifts",
+      "slot": "C",
+      "level": 1,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [],
+      "cues": [
+        {
+          "text": "Front knee stays lined up over the ankle.",
+          "kind": "researched"
+        },
+        {
+          "text": "Go slowly and stay in control.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep your hips level — don't let them tilt.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Front knee stays lined up over the ankle.",
+          "url": "https://www.hingehealth.com/resources/articles/split-squat/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Your front knee should be aligned over your ankle.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Go slowly and stay in control.",
+          "url": "https://www.hingehealth.com/resources/articles/lunge/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Perform the lunge more slowly, focusing on controlled movements.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep your hips level — don't let them tilt.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your hips from tilting as you stand on one leg to really target your gluteus medius",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=cugLfYNRq_Y",
+        "title": "Split Leg Front-to-Back Weight Shift",
+        "channel": "National Center on Health, Physical Activity and Disability (NCHPAD)",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-splitshift",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-stepup-low",
+      "name": "Low step-up",
+      "slot": "C",
+      "level": 1,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "step"
+      ],
+      "cues": [
+        {
+          "text": "Push through the foot on the step and straighten the knee.",
+          "kind": "researched"
+        },
+        {
+          "text": "No push-off from the bottom foot — the leg on the step does the work.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep your weight on the foot on the step.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Push through the foot on the step and straighten the knee.",
+          "url": "https://www.hingehealth.com/resources/articles/lateral-step-ups/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "push through the foot on the step, straightening your knee and lifting your other foot off the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "No push-off from the bottom foot — the leg on the step does the work.",
+          "url": "https://www.hingehealth.com/resources/articles/lateral-step-ups/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Limit any “push off” momentum from the foot that’s on the floor . Just focus on using the leg that’s on the step to lift you up.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep your weight on the foot on the step.",
+          "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
+          "publisher": "UMass Memorial Health library",
+          "quote": "Keep your weight on the foot that’s on the block—don’t push off from the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wfhXnLILqdk",
+        "title": "Step Up Exercise | Osteoarthritis Physiotherapy",
+        "channel": "Cornerstone Physiotherapy",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-stepup-low",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-curtsy-wall",
+      "name": "Curtsy lunge using the wall",
+      "slot": "C",
+      "level": 2,
+      "unilateral": true,
+      "source": "physio",
+      "dose": {
+        "rounds": 1,
+        "reps": [
+          5,
+          5
+        ],
+        "text": "5 each side"
+      },
+      "equipment": [
+        "wall"
+      ],
+      "cues": [
+        {
+          "text": "Step back.",
+          "kind": "physio"
+        },
+        {
+          "text": "Push hip out to the side.",
+          "kind": "physio"
+        },
+        {
+          "text": "Lunge, with hands sliding up the wall as in child's pose.",
+          "kind": "physio"
+        },
+        {
+          "text": "Chest stays open.",
+          "kind": "physio",
+          "emphasis": true
+        }
+      ],
+      "cueSources": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=btBFrvAVkyU",
+        "title": "Hip Mobility: Wall Curtsy Lunge",
+        "channel": "Injury Prevention",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-curtsy-wall",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-stepup-high",
+      "name": "Higher step-up with 3 s lowering",
+      "slot": "C",
+      "level": 2,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side, 3 s down"
+      },
+      "equipment": [
+        "step"
+      ],
+      "cues": [
+        {
+          "text": "No push-off from the bottom foot — the leg on the step does the work.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep your weight on the foot on the step.",
+          "kind": "researched"
+        },
+        {
+          "text": "Lower slowly until just the heel touches.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "No push-off from the bottom foot — the leg on the step does the work.",
+          "url": "https://www.hingehealth.com/resources/articles/lateral-step-ups/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Limit any “push off” momentum from the foot that’s on the floor . Just focus on using the leg that’s on the step to lift you up.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep your weight on the foot on the step.",
+          "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
+          "publisher": "UMass Memorial Health library",
+          "quote": "Keep your weight on the foot that’s on the block—don’t push off from the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Lower slowly until just the heel touches.",
+          "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
+          "publisher": "UMass Memorial Health library",
+          "quote": "Then slowly lower the foot until only the heel touches the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=XUtlx1X1tXE",
+        "title": "Step-Up With Slow Eccentric",
+        "channel": "Revo Physiotherapy and Sports Performance",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-stepup-high",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-rdl-supported",
+      "name": "Supported single-leg RDL",
+      "slot": "C",
+      "level": 2,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side, fingertips on wall or chair"
+      },
+      "equipment": [
+        [
+          "wall",
+          "bench"
+        ]
+      ],
+      "cues": [
+        {
+          "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
+          "kind": "own"
+        },
+        {
+          "text": "Chest towards the floor by hinging at the hips.",
+          "kind": "researched"
+        },
+        {
+          "text": "Standing knee can stay slightly bent.",
+          "kind": "researched"
+        },
+        {
+          "text": "Don't let the lifted-leg side rotate up — hips stay square.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Chest towards the floor by hinging at the hips.",
+          "url": "https://www.hingehealth.com/resources/articles/glute-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Move your chest toward the floor by hinging at your hips.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Standing knee can stay slightly bent.",
+          "url": "https://www.hingehealth.com/resources/articles/glute-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Your knee can be slightly bent as you hinge.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Don't let the lifted-leg side rotate up — hips stay square.",
+          "url": "https://www.strengthlog.com/single-leg-romanian-deadlift",
+          "publisher": "StrengthLog",
+          "quote": "you don’t want the side with your lifted leg to start rotating upwards.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Iok3nSFXLUU",
+        "title": "Hand Supported Single Leg Deadlift",
+        "channel": "The Barbell Physio",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-rdl-supported",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-march-banded",
+      "name": "Standing banded march",
+      "slot": "C",
+      "level": 2,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "band"
+      ],
+      "cues": [
+        {
+          "text": "Core on, neutral posture throughout.",
+          "kind": "researched"
+        },
+        {
+          "text": "Upper body still — don't lean back.",
+          "kind": "researched"
+        },
+        {
+          "text": "Slow and controlled.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Core on, neutral posture throughout.",
+          "url": "https://www.strengthlog.com/banded-hip-march",
+          "publisher": "StrengthLog",
+          "quote": "Engage your core and maintain a neutral posture throughout the exercise.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Upper body still — don't lean back.",
+          "url": "https://www.strengthlog.com/banded-hip-march",
+          "publisher": "StrengthLog",
+          "quote": "Make sure to keep your upper body stable and avoid leaning backward during the movement.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Slow and controlled.",
+          "url": "https://www.strengthlog.com/banded-hip-march",
+          "publisher": "StrengthLog",
+          "quote": "Perform the exercise slowly and with control",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=AzaVcEgAj28",
+        "title": "Banded Hip Flexor March",
+        "channel": "Resilience Physical Therapy and Wellness",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-march-banded",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-slsquat-box",
+      "name": "Single-leg squat to box",
+      "slot": "C",
+      "level": 3,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          6,
+          8
+        ],
+        "text": "2 × 6–8 each side"
+      },
+      "equipment": [
+        "box"
+      ],
+      "cues": [
+        {
+          "text": "Bend the knee as the chest leans slightly forward.",
+          "kind": "researched"
+        },
+        {
+          "text": "Make it easier by bending less.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep your hips level — don't let them tilt.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Bend the knee as the chest leans slightly forward.",
+          "url": "https://www.hingehealth.com/resources/articles/single-leg-squat/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Bend through your knee as you lean your chest slightly toward the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Make it easier by bending less.",
+          "url": "https://www.hingehealth.com/resources/articles/single-leg-squat/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Reduce your range of motion by limiting how much you bend your knee when performing the squat.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep your hips level — don't let them tilt.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your hips from tilting as you stand on one leg to really target your gluteus medius",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=__V4UEzKSBg",
+        "title": "Single Leg Squat to a Box",
+        "channel": "The Active Life",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-slsquat-box",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-revlunge",
+      "name": "Slow reverse lunge",
+      "slot": "C",
+      "level": 3,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side, slow"
+      },
+      "equipment": [],
+      "cues": [
+        {
+          "text": "Weight mostly in the front leg; front knee over the ankle.",
+          "kind": "researched"
+        },
+        {
+          "text": "Push through the front foot to stand.",
+          "kind": "researched"
+        },
+        {
+          "text": "Go slowly and stay in control.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Weight mostly in the front leg; front knee over the ankle.",
+          "url": "https://www.hingehealth.com/resources/articles/reverse-lunges/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Keep your weight mostly in your front leg, and make sure your front knee is aligned directly over your ankle",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Push through the front foot to stand.",
+          "url": "https://www.hingehealth.com/resources/articles/reverse-lunges/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Then push through your front foot as you straighten your legs and return to standing.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Go slowly and stay in control.",
+          "url": "https://www.hingehealth.com/resources/articles/lunge/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Perform the lunge more slowly, focusing on controlled movements.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=uzNO9O8wyeI",
+        "title": "How to Reverse Lunge with Kyle Sela, Doctor of Physical Therapy",
+        "channel": "Kyle Sela, Physical Therapist & Strength Coach",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-revlunge",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-latstep",
+      "name": "Lateral step-down",
+      "slot": "C",
+      "level": 3,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          10
+        ],
+        "text": "2 × 8–10 each side"
+      },
+      "equipment": [
+        "step"
+      ],
+      "cues": [
+        {
+          "text": "Keep your weight on the foot on the step.",
+          "kind": "researched"
+        },
+        {
+          "text": "Lower slowly until just the heel touches.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep your hips level — don't let them tilt.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Keep your weight on the foot on the step.",
+          "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
+          "publisher": "UMass Memorial Health library",
+          "quote": "Keep your weight on the foot that’s on the block—don’t push off from the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Lower slowly until just the heel touches.",
+          "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
+          "publisher": "UMass Memorial Health library",
+          "quote": "Then slowly lower the foot until only the heel touches the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep your hips level — don't let them tilt.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your hips from tilting as you stand on one leg to really target your gluteus medius",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=_r_vsI64pyw",
+        "title": "Lateral Step Down",
+        "channel": "E3 Rehab Exercise Library",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-latstep",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-rdl-kb",
+      "name": "Single-leg RDL with kettlebell",
+      "slot": "C",
+      "level": 4,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          8
+        ],
+        "text": "2 × 8 each side"
+      },
+      "equipment": [
+        "kettlebell"
+      ],
+      "cues": [
+        {
+          "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
+          "kind": "own"
+        },
+        {
+          "text": "Chest towards the floor by hinging at the hips.",
+          "kind": "researched"
+        },
+        {
+          "text": "Standing knee can stay slightly bent.",
+          "kind": "researched"
+        },
+        {
+          "text": "Don't let the lifted-leg side rotate up — hips stay square.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Chest towards the floor by hinging at the hips.",
+          "url": "https://www.hingehealth.com/resources/articles/glute-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Move your chest toward the floor by hinging at your hips.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Standing knee can stay slightly bent.",
+          "url": "https://www.hingehealth.com/resources/articles/glute-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Your knee can be slightly bent as you hinge.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Don't let the lifted-leg side rotate up — hips stay square.",
+          "url": "https://www.strengthlog.com/single-leg-romanian-deadlift",
+          "publisher": "StrengthLog",
+          "quote": "you don’t want the side with your lifted leg to start rotating upwards.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=s1CwPjiNXXA",
+        "title": "Single Leg Romanian Deadlift with Kettle Bell Demonstration By Physiotherapist",
+        "channel": "GRSMcentre",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-rdl-kb",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-bulgarian",
+      "name": "Bulgarian split squat",
+      "slot": "C",
+      "level": 4,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          6,
+          8
+        ],
+        "text": "2 × 6–8 each side"
+      },
+      "equipment": [
+        "bench"
+      ],
+      "cues": [
+        {
+          "text": "Pelvis faces forward, low back neutral.",
+          "kind": "researched"
+        },
+        {
+          "text": "Front knee tracks in line with your toes — don't let it cave in.",
+          "kind": "researched"
+        },
+        {
+          "text": "Torso as upright as you can.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Pelvis faces forward, low back neutral.",
+          "url": "https://www.physitrack.com/exercise-library/how-to-perform-the-bulgarian-split-squat-exercise",
+          "publisher": "Physitrack exercise library",
+          "quote": "Pelvis faces forward and lower back is in neutral position.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Front knee tracks in line with your toes — don't let it cave in.",
+          "url": "https://www.strengthlog.com/bulgarian-split-squat/",
+          "publisher": "StrengthLog",
+          "quote": "Focus on keeping your knee in line with your toes throughout the movement.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Torso as upright as you can.",
+          "url": "https://www.strengthlog.com/bulgarian-split-squat/",
+          "publisher": "StrengthLog",
+          "quote": "Try to keep your torso as upright as possible during the entire movement.",
+          "status": "Secondary",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Oflhq6cqlx0",
+        "title": "Bulgarian Split Squat",
+        "channel": "Pivotal Motion Physiotherapy - Physiotherapist Newmarket",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-bulgarian",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "c-latstep-high",
+      "name": "Higher lateral step-down",
+      "slot": "C",
+      "level": 4,
+      "unilateral": true,
+      "source": "added",
+      "dose": {
+        "rounds": 2,
+        "reps": [
+          8,
+          8
+        ],
+        "text": "2 × 8 each side, higher step"
+      },
+      "equipment": [
+        "step"
+      ],
+      "cues": [
+        {
+          "text": "Keep your weight on the foot on the step.",
+          "kind": "researched"
+        },
+        {
+          "text": "Lower slowly until just the heel touches.",
+          "kind": "researched"
+        },
+        {
+          "text": "Keep your hips level — don't let them tilt.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Keep your weight on the foot on the step.",
+          "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
+          "publisher": "UMass Memorial Health library",
+          "quote": "Keep your weight on the foot that’s on the block—don’t push off from the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Lower slowly until just the heel touches.",
+          "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
+          "publisher": "UMass Memorial Health library",
+          "quote": "Then slowly lower the foot until only the heel touches the floor.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Keep your hips level — don't let them tilt.",
+          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Focus on keeping your hips from tilting as you stand on one leg to really target your gluteus medius",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=GXH1Rpv5sDw",
+        "title": "Lateral Step Down",
+        "channel": "Restore Thrive",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "c-latstep-high",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
+    },
+    {
+      "id": "x-tyi",
+      "name": "Ts, Ys, Is with 3 kg",
+      "slot": "extra",
+      "level": null,
+      "unilateral": false,
+      "source": "physio",
+      "dose": {
+        "rounds": 3,
+        "reps": [
+          15,
+          15
+        ],
+        "text": "5 T + 5 Y + 5 I, × 3 rounds"
+      },
+      "equipment": [
+        "weight",
+        "bench"
+      ],
+      "cues": [
+        {
+          "text": "Slight chin tuck.",
+          "kind": "physio"
+        },
+        {
+          "text": "Lengthen at the shoulder.",
+          "kind": "physio"
+        },
+        {
+          "text": "Squeeze the shoulder blades together on the T.",
+          "kind": "researched"
+        },
+        {
+          "text": "Don't let your shoulders creep up to your ears.",
+          "kind": "researched"
+        }
+      ],
+      "cueSources": [
+        {
+          "cue": "Squeeze the shoulder blades together on the T.",
+          "url": "https://www.hingehealth.com/resources/articles/scapular-stabilization-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "Lower your arms, then lift them out to the sides into a “T,” squeezing your shoulder blades together.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "cue": "Don't let your shoulders creep up to your ears.",
+          "url": "https://www.hingehealth.com/resources/articles/scapular-stabilization-exercises/",
+          "publisher": "Hinge Health (physical therapists)",
+          "quote": "avoid letting your shoulders lift toward your ears.",
+          "status": "Verified",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=aFtzZl4ySMo",
+        "title": "Prone Y's, T's, & I's",
+        "channel": "[P]rehab",
+        "verified": true,
+        "verifiedVia": "youtube oembed",
+        "verifiedOn": "2026-12-03"
+      },
+      "diagram": {
+        "pose": "x-tyi",
+        "renderer": "js/diagram/poses.js"
+      },
+      "safetyNote": null
     }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "m-hipflexor",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "m-addrock",
-   "name": "Adductor rock-back",
-   "aka": "Four-point kneeling squat",
-   "slot": "M",
-   "level": null,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 slow rocks each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [
-    {
-     "text": "Rock back and forth.",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "m-addrock",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "m-9090",
-   "name": "90/90 hip drill with small weight",
-   "slot": "M",
-   "level": null,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 1,
-    "reps": [
-     5,
-     5
-    ],
-    "text": "5 each side"
-   },
-   "drawBoost": {
-    "ifNotSeenInSessions": 2,
-    "weight": 3,
-    "why": "Physio: every other day"
-   },
-   "equipment": [
-    "mat",
-    "weight"
-   ],
-   "cues": [
-    {
-     "text": "Reach the weight out.",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "m-9090",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "m-latrock",
-   "name": "Lat rocks on the roller",
-   "slot": "M",
-   "level": null,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 rocks each side"
-   },
-   "equipment": [
-    "mat",
-    "roller"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "m-latrock",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "m-thread",
-   "name": "Thread the needle with the roller",
-   "slot": "M",
-   "level": null,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat",
-    "roller"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "m-thread",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-breathing",
-   "name": "Core retraining breathing",
-   "slot": "A",
-   "level": 1,
-   "unilateral": false,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 slow breaths"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [
-    {
-     "text": "Hands on ribs to feel rib position.",
-     "kind": "physio"
-    },
-    {
-     "text": "Ribs wide — \"think breathe in and hold it\".",
-     "kind": "physio"
-    },
-    {
-     "text": "Hip bones together.",
-     "kind": "physio"
-    },
-    {
-     "text": "\"Keep the circle open\".",
-     "kind": "physio"
-    },
-    {
-     "text": "\"Just do it less\".",
-     "kind": "physio"
-    },
-    {
-     "text": "Neck neutral (or on a pillow).",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-breathing",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-heelslide",
-   "name": "Heel slides",
-   "slot": "A",
-   "level": 1,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 slow slides each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-heelslide",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-fallout",
-   "name": "Bent-knee fallouts",
-   "slot": "A",
-   "level": 1,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-fallout",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-bklift",
-   "name": "Bent-knee leg lift",
-   "slot": "A",
-   "level": 2,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [
-    {
-     "text": "Hands on ribs to feel rib position.",
-     "kind": "physio"
-    },
-    {
-     "text": "Ribs wide — \"think breathe in and hold it\".",
-     "kind": "physio"
-    },
-    {
-     "text": "Hip bones together.",
-     "kind": "physio"
-    },
-    {
-     "text": "\"Keep the circle open\".",
-     "kind": "physio"
-    },
-    {
-     "text": "\"Just do it less\".",
-     "kind": "physio"
-    },
-    {
-     "text": "Neck neutral (or on a pillow).",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-bklift",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-deadbug-legs",
-   "name": "Dead bug (legs only)",
-   "slot": "A",
-   "level": 2,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-deadbug-legs",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-curlup",
-   "name": "Curl-up with deep-core draw-in",
-   "slot": "A",
-   "level": 2,
-   "unilateral": false,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "holdSec": [
-     5,
-     5
-    ],
-    "text": "Draw in first, then 2 × 8–10 curl-ups with a 5 s hold"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-curlup",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-legext",
-   "name": "Leg extension",
-   "slot": "A",
-   "level": 3,
-   "unilateral": true,
-   "source": "physio",
-   "progressionOf": "a-bklift",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [
-    {
-     "text": "Ribs wide — \"think breathe in and hold it\".",
-     "kind": "physio"
-    },
-    {
-     "text": "Hip bones together.",
-     "kind": "physio"
-    },
-    {
-     "text": "\"Keep the circle open\".",
-     "kind": "physio"
-    },
-    {
-     "text": "\"Just do it less\".",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-legext",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-toetap-overhead",
-   "name": "Bent-knee toe tap with weighted arms overhead",
-   "slot": "A",
-   "level": 3,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat",
-    "weight"
-   ],
-   "cues": [
-    {
-     "text": "Ribs wide — \"think breathe in and hold it\".",
-     "kind": "physio"
-    },
-    {
-     "text": "Hip bones together.",
-     "kind": "physio"
-    },
-    {
-     "text": "\"Just do it less\".",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-toetap-overhead",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-plank",
-   "name": "Plank",
-   "slot": "A",
-   "level": 3,
-   "unilateral": false,
-   "source": "physio",
-   "dose": {
-    "rounds": 2,
-    "holdSec": [
-     20,
-     30
-    ],
-    "text": "2 × 20–30 s"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [
-    {
-     "text": "Shift weight over shoulders.",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-plank",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-deadbug",
-   "name": "Full dead bug",
-   "slot": "A",
-   "level": 3,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-deadbug",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-birddog",
-   "name": "Bird dog",
-   "slot": "A",
-   "level": 3,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-birddog",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-overhead-bench",
-   "name": "Overhead reach on the bench, 5 kg",
-   "slot": "A",
-   "level": 4,
-   "unilateral": false,
-   "source": "physio",
-   "dose": {
-    "rounds": 3,
-    "reps": [
-     8,
-     8
-    ],
-    "text": "3 × 8"
-   },
-   "equipment": [
-    "bench",
-    "weight"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-overhead-bench",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-deadbug-weighted",
-   "name": "Weighted dead bug",
-   "slot": "A",
-   "level": 4,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat",
-    "weight"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-deadbug-weighted",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-bear",
-   "name": "Bear hold",
-   "slot": "A",
-   "level": 4,
-   "unilateral": false,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "holdSec": [
-     20,
-     30
-    ],
-    "text": "2 × 20–30 s"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-bear",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "a-pallof",
-   "name": "Banded Pallof press",
-   "slot": "A",
-   "level": 4,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side (band anchored to your side)"
-   },
-   "equipment": [
-    "longband"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "a-pallof",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-add-lying",
-   "name": "Lying adductor band pull-ins",
-   "slot": "B",
-   "level": 1,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 3,
-    "reps": [
-     8,
-     8
-    ],
-    "holdSec": [
-     3,
-     3
-    ],
-    "text": "3 × 8 each side, 3 s hold"
-   },
-   "equipment": [
-    "mat",
-    "longband"
-   ],
-   "cues": [
-    {
-     "text": "Heel to heel, hold 3 s.",
-     "kind": "physio"
-    },
-    {
-     "text": "You have to feel the muscle belly.",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-add-lying",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-abduction",
-   "name": "Side-lying hip abduction",
-   "slot": "B",
-   "level": 1,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [
-    {
-     "text": "Roll the top hip slightly forward.",
-     "kind": "own"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-abduction",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-clam",
-   "name": "Clamshell",
-   "slot": "B",
-   "level": 1,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-clam",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-add-standing",
-   "name": "Standing adductor band pull-ins",
-   "slot": "B",
-   "level": 2,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 3,
-    "reps": [
-     8,
-     8
-    ],
-    "holdSec": [
-     3,
-     3
-    ],
-    "text": "3 × 8 each side, 3 s hold"
-   },
-   "equipment": [
-    "longband"
-   ],
-   "progressionNote": "Bands progress yellow → red → green.",
-   "cues": [
-    {
-     "text": "Heel to heel, hold 3 s.",
-     "kind": "physio"
-    },
-    {
-     "text": "You have to feel the muscle belly.",
-     "kind": "physio"
-    },
-    {
-     "text": "Bands progress yellow → red → green.",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-add-standing",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-toetaps",
-   "name": "Banded toe taps",
-   "slot": "B",
-   "level": 2,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 3,
-    "reps": [
-     8,
-     8
-    ],
-    "text": "3 × 8 each side"
-   },
-   "equipment": [
-    "band"
-   ],
-   "cues": [
-    {
-     "text": "Must feel bum.",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-toetaps",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-clam-banded",
-   "name": "Banded clamshell",
-   "slot": "B",
-   "level": 2,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat",
-    "band"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-clam-banded",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-sideplank-knees",
-   "name": "Side plank from knees",
-   "slot": "B",
-   "level": 2,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "holdSec": [
-     20,
-     30
-    ],
-    "text": "2 × 20–30 s each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-sideplank-knees",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-copenhagen-bent",
-   "name": "Copenhagen plank, bent knee",
-   "slot": "B",
-   "level": 3,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 1,
-    "reps": [
-     5,
-     8
-    ],
-    "text": "5–8 reps each side: fast up, 3 s down, 2 s hold"
-   },
-   "equipment": [
-    "mat",
-    "bench"
-   ],
-   "cues": [
-    {
-     "text": "Fast up, 3 s down, 2 s hold.",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-copenhagen-bent",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-sideplank",
-   "name": "Full side plank",
-   "slot": "B",
-   "level": 3,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "holdSec": [
-     20,
-     30
-    ],
-    "text": "2 × 20–30 s each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-sideplank",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-slbridge",
-   "name": "Single-leg bridge",
-   "slot": "B",
-   "level": 3,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [
-    {
-     "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
-     "kind": "own"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-slbridge",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-sideplank-lift",
-   "name": "Side plank with top-leg lift",
-   "slot": "B",
-   "level": 4,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     6,
-     8
-    ],
-    "text": "2 × 6–8 lifts each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-sideplank-lift",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-slbridge-march",
-   "name": "Single-leg bridge with march",
-   "slot": "B",
-   "level": 4,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 marches each side"
-   },
-   "equipment": [
-    "mat"
-   ],
-   "cues": [
-    {
-     "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
-     "kind": "own"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-slbridge-march",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "b-copenhagen-long",
-   "name": "Long-lever Copenhagen",
-   "slot": "B",
-   "level": 4,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 1,
-    "reps": [
-     5,
-     8
-    ],
-    "text": "5–8 reps each side: fast up, 3 s down, 2 s hold"
-   },
-   "equipment": [
-    "mat",
-    "bench"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "b-copenhagen-long",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": "Only once your physio OKs it."
-  },
-  {
-   "id": "c-slstand",
-   "name": "Single-leg stand at a mirror",
-   "slot": "C",
-   "level": 1,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "holdSec": [
-     30,
-     30
-    ],
-    "text": "2 × 30 s each side — pelvis level"
-   },
-   "equipment": [
-    "mirror"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-slstand",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-splitshift",
-   "name": "Split-stance weight shifts",
-   "slot": "C",
-   "level": 1,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-splitshift",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-stepup-low",
-   "name": "Low step-up",
-   "slot": "C",
-   "level": 1,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "step"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-stepup-low",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-curtsy-wall",
-   "name": "Curtsy lunge using the wall",
-   "slot": "C",
-   "level": 2,
-   "unilateral": true,
-   "source": "physio",
-   "dose": {
-    "rounds": 1,
-    "reps": [
-     5,
-     5
-    ],
-    "text": "5 each side"
-   },
-   "equipment": [
-    "wall"
-   ],
-   "cues": [
-    {
-     "text": "Step back.",
-     "kind": "physio"
-    },
-    {
-     "text": "Push hip out to the side.",
-     "kind": "physio"
-    },
-    {
-     "text": "Lunge, with hands sliding up the wall as in child's pose.",
-     "kind": "physio"
-    },
-    {
-     "text": "Chest stays open.",
-     "kind": "physio",
-     "emphasis": true
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-curtsy-wall",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-stepup-high",
-   "name": "Higher step-up with 3 s lowering",
-   "slot": "C",
-   "level": 2,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side, 3 s down"
-   },
-   "equipment": [
-    "step"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-stepup-high",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-rdl-supported",
-   "name": "Supported single-leg RDL",
-   "slot": "C",
-   "level": 2,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side, fingertips on wall or chair"
-   },
-   "equipment": [
-    [
-     "wall",
-     "bench"
-    ]
-   ],
-   "cues": [
-    {
-     "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
-     "kind": "own"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-rdl-supported",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-march-banded",
-   "name": "Standing banded march",
-   "slot": "C",
-   "level": 2,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "band"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-march-banded",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-slsquat-box",
-   "name": "Single-leg squat to box",
-   "slot": "C",
-   "level": 3,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     6,
-     8
-    ],
-    "text": "2 × 6–8 each side"
-   },
-   "equipment": [
-    "box"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-slsquat-box",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-revlunge",
-   "name": "Slow reverse lunge",
-   "slot": "C",
-   "level": 3,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side, slow"
-   },
-   "equipment": [],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-revlunge",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-latstep",
-   "name": "Lateral step-down",
-   "slot": "C",
-   "level": 3,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     10
-    ],
-    "text": "2 × 8–10 each side"
-   },
-   "equipment": [
-    "step"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-latstep",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-rdl-kb",
-   "name": "Single-leg RDL with kettlebell",
-   "slot": "C",
-   "level": 4,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     8
-    ],
-    "text": "2 × 8 each side"
-   },
-   "equipment": [
-    "kettlebell"
-   ],
-   "cues": [
-    {
-     "text": "Imagine a pervy old man is trying to stick his finger in your butt — squeeze and move away from it.",
-     "kind": "own"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-rdl-kb",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-bulgarian",
-   "name": "Bulgarian split squat",
-   "slot": "C",
-   "level": 4,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     6,
-     8
-    ],
-    "text": "2 × 6–8 each side"
-   },
-   "equipment": [
-    "bench"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-bulgarian",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "c-latstep-high",
-   "name": "Higher lateral step-down",
-   "slot": "C",
-   "level": 4,
-   "unilateral": true,
-   "source": "added",
-   "dose": {
-    "rounds": 2,
-    "reps": [
-     8,
-     8
-    ],
-    "text": "2 × 8 each side, higher step"
-   },
-   "equipment": [
-    "step"
-   ],
-   "cues": [],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "c-latstep-high",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  },
-  {
-   "id": "x-tyi",
-   "name": "Ts, Ys, Is with 3 kg",
-   "slot": "extra",
-   "level": null,
-   "unilateral": false,
-   "source": "physio",
-   "dose": {
-    "rounds": 3,
-    "reps": [
-     15,
-     15
-    ],
-    "text": "5 T + 5 Y + 5 I, × 3 rounds"
-   },
-   "equipment": [
-    "weight",
-    "bench"
-   ],
-   "cues": [
-    {
-     "text": "Slight chin tuck.",
-     "kind": "physio"
-    },
-    {
-     "text": "Lengthen at the shoulder.",
-     "kind": "physio"
-    }
-   ],
-   "cueSources": [],
-   "video": null,
-   "diagram": {
-    "pose": "x-tyi",
-    "renderer": "js/diagram/poses.js"
-   },
-   "safetyNote": null
-  }
- ],
- "equipmentNote": "Equipment entries are all required; a nested array means any one of them."
+  ],
+  "equipmentNote": "Equipment entries are all required; a nested array means any one of them."
 }
