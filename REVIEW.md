@@ -6,8 +6,10 @@ _Last updated: Phase 2 complete. Videos are verified, researched cues are added,
 
 - **Videos (48/48):** every exercise has one YouTube video. Each was found by searching YouTube and then checked with YouTube's oEmbed endpoint, which confirms the video exists, can be embedded, and has the title and channel shown. One first pick (the curl-up) had embedding turned off, so it was replaced. Nothing was guessed. oEmbed **can't** check what's in the video, so please watch each one once.
 - **Videos from channels that aren't physio clinics** (marked ⚠️ in the table): *Shift Human Performance – Coach Jen Kates* (weighted dead bug), *StrongStrides* (lying adductor pull-ins), *Injury Prevention* (curtsy lunge at the wall), *NCHPAD* (split-stance weight shifts; a US disability-health centre), *Restore Thrive* (higher lateral step-down), *Prime Health Co.* (McGill curl-up) and *The Active Life* (single-leg squat to box). They looked like the best matches, but check them first.
-- **Researched cues (117):** each one comes from a page that was opened and saved, and the supporting quote appears on it word for word (checked by script). They're listed in `docs/sources.md` with the URL and quote. Most come from Hinge Health's physio-written articles, plus Physitrack, UMass Memorial Health, HealthLink BC, ColumbiaDoctors and The Prehab Guys. **Secondary** ones (Peloton, StrengthLog, Tom's Guide) are fitness publications; they cover the 90/90, bear hold, Copenhagen, Bulgarian split squat, pullover-style reach, single-leg RDL, banded march and curl-up.
+- **Researched cues (113):** each one comes from a page that was opened and saved, and the supporting quote appears on it word for word (checked by script). They're listed in `docs/sources.md` with the URL and quote. Most come from Hinge Health's physio-written articles, plus Physitrack, UMass Memorial Health, HealthLink BC, ColumbiaDoctors and The Prehab Guys. **Secondary** ones (Peloton, StrengthLog, Tom's Guide) are fitness publications; they cover the 90/90, bear hold, Copenhagen, Bulgarian split squat, pullover-style reach, single-leg RDL, banded march and curl-up.
 - **Some cues are borrowed from a closely related exercise.** For example, "No push-off from the bottom foot" for the step-ups comes from a *lateral* step-up page, and "Neck relaxed, chin tucked, abs on" for the bench reach comes from a foam-roller page. The quote is always shown in `docs/sources.md`, so you can judge.
+- **Independent check:** a separate agent re-fetched every page and re-ran every oEmbed lookup from scratch. Results: 48/48 videos match, 113/113 quotes were found verbatim on the live pages, and Secondary/Verified labels are consistent. It flagged 7 cues that stretched their source. I fixed 3 (re-quoted or reworded) and **removed** 4 rather than keep a weak source. So these exercises have only **2 cues**: overhead reach on the bench, lying adductor pull-ins, split-stance weight shifts and higher step-up. Your physio's cues for them would be the best fill.
+- **Videos to watch first** (the title is a loose fit): *Dead Bug Toe Taps* for the toe tap with weighted arms overhead, which may only show the basic version; *Banded Hip Flexor March* for the standing banded march, which may be lying down; *Bench Lat Pullover* for the overhead reach on the bench.
 - **Community cues: none.** Reddit and most forums refuse automated page fetches. Your brief says cues must come only from pages actually opened, so I didn't add any rather than use search snippets. If you have favourite Reddit threads, paste the links and I'll add up to 2 per exercise.
 - **Your physio's cues always show first**, then yours, then researched ones.
 
@@ -57,11 +59,11 @@ The diagrams I'm least happy with: **90/90 hip drill, Copenhagen planks, curtsy 
 | A | 3 | Plank | physio | 1 | 0 | 3 | 0 | ✅ | ✅ Release Physical Therapy Washington DC |
 | A | 3 | Full dead bug | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
 | A | 3 | Bird dog | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
-| A | 4 | Overhead reach on the bench, 5 kg | physio | 0 | 0 | 3 (1 secondary) | 0 | ✅ | ✅ The Physio Fix |
+| A | 4 | Overhead reach on the bench, 5 kg | physio | 0 | 0 | 2 (1 secondary) | 0 | ❌ 2 | ✅ The Physio Fix |
 | A | 4 | Weighted dead bug | added | 0 | 0 | 3 | 0 | ✅ | ✅ Shift Human Performance - Coach Jen Kates ⚠️ |
 | A | 4 | Bear hold | added | 0 | 0 | 3 (3 secondary) | 0 | ✅ | ✅ In Motion PT NY |
 | A | 4 | Banded Pallof press | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
-| B | 1 | Lying adductor band pull-ins | physio | 2 | 0 | 1 | 0 | ✅ | ✅ StrongStrides ⚠️ |
+| B | 1 | Lying adductor band pull-ins | physio | 2 | 0 | 0 | 0 | ❌ 2 | ✅ StrongStrides ⚠️ |
 | B | 1 | Side-lying hip abduction | added | 0 | 1 | 3 | 0 | ✅ | ✅ [P]rehab |
 | B | 1 | Clamshell | added | 0 | 0 | 3 | 0 | ✅ | ✅ Hinge Health |
 | B | 2 | Standing adductor band pull-ins | physio | 3 | 0 | 0 | 0 | ✅ | ✅ AskDoctorJo |
@@ -75,10 +77,10 @@ The diagrams I'm least happy with: **90/90 hip drill, Copenhagen planks, curtsy 
 | B | 4 | Single-leg bridge with march | added | 0 | 1 | 3 | 0 | ✅ | ✅ Foundation Chiropractic + Physiotherapy |
 | B | 4 | Long-lever Copenhagen | added | 0 | 0 | 3 (1 secondary) | 0 | ✅ | ✅ Physio Plus Fitness |
 | C | 1 | Single-leg stand at a mirror | added | 0 | 0 | 3 | 0 | ✅ | ✅ Medbridge |
-| C | 1 | Split-stance weight shifts | added | 0 | 0 | 3 | 0 | ✅ | ✅ National Center on Health, Physical Activity and Disability (NCHPAD) ⚠️ |
+| C | 1 | Split-stance weight shifts | added | 0 | 0 | 2 | 0 | ❌ 2 | ✅ National Center on Health, Physical Activity and Disability (NCHPAD) ⚠️ |
 | C | 1 | Low step-up | added | 0 | 0 | 3 | 0 | ✅ | ✅ Cornerstone Physiotherapy |
 | C | 2 | Curtsy lunge using the wall | physio | 4 | 0 | 0 | 0 | ✅ | ✅ Injury Prevention ⚠️ |
-| C | 2 | Higher step-up with 3 s lowering | added | 0 | 0 | 3 | 0 | ✅ | ✅ Revo Physiotherapy and Sports Performance |
+| C | 2 | Higher step-up with 3 s lowering | added | 0 | 0 | 2 | 0 | ❌ 2 | ✅ Revo Physiotherapy and Sports Performance |
 | C | 2 | Supported single-leg RDL | added | 0 | 1 | 3 (1 secondary) | 0 | ✅ | ✅ The Barbell Physio |
 | C | 2 | Standing banded march | added | 0 | 0 | 3 (3 secondary) | 0 | ✅ | ✅ Resilience Physical Therapy and Wellness |
 | C | 3 | Single-leg squat to box | added | 0 | 0 | 3 | 0 | ✅ | ✅ The Active Life ⚠️ |

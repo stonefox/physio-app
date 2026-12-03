@@ -69,7 +69,7 @@
           "cue": "Press hands down and forward while the hips go back — opposite directions.",
           "url": "https://www.healthlinkbc.ca/healthwise/yoga-extended-puppy-pose",
           "publisher": "HealthLink BC",
-          "quote": "By moving your arms and hips in opposite directions",
+          "quote": "Press your hands down and forward into the floor, and feel the stretch in your arms. At the same time, move your hips back toward your heels.",
           "status": "Verified",
           "checkedOn": "2026-12-03"
         },
@@ -810,7 +810,7 @@
           "kind": "researched"
         },
         {
-          "text": "If your low back lifts off your hand, the core has switched off.",
+          "text": "If your low back lifts off your hand, you're not bracing as much as you think.",
           "kind": "researched"
         }
       ],
@@ -832,10 +832,10 @@
           "checkedOn": "2026-12-03"
         },
         {
-          "cue": "If your low back lifts off your hand, the core has switched off.",
+          "cue": "If your low back lifts off your hand, you're not bracing as much as you think.",
           "url": "https://www.tomsguide.com/wellness/workouts/stop-doing-100s-of-sit-ups-to-build-strong-stable-abs-mcgill-curl-ups-are-elite-and-heres-how-to-do-them",
           "publisher": "Tom's Guide",
-          "quote": "If you feel your lower back lifting away from your hand, it’s a sign you’re not properly engaging your core",
+          "quote": "If you feel your lower back lifting away from your hand, it’s a sign you’re not properly engaging your core as much as you think",
           "status": "Secondary",
           "checkedOn": "2026-12-03"
         }
@@ -1199,10 +1199,6 @@
           "kind": "researched"
         },
         {
-          "text": "Neck relaxed, chin tucked, abs on so your back doesn't arch.",
-          "kind": "researched"
-        },
-        {
           "text": "Breathe out on the hard part.",
           "kind": "researched"
         }
@@ -1214,14 +1210,6 @@
           "publisher": "StrengthLog",
           "quote": "Lower the dumbbell down behind your head, while keeping your arms almost completely straight, just with a slight bend in the elbows.",
           "status": "Secondary",
-          "checkedOn": "2026-12-03"
-        },
-        {
-          "cue": "Neck relaxed, chin tucked, abs on so your back doesn't arch.",
-          "url": "https://www.hingehealth.com/resources/articles/how-to-use-a-foam-roller/",
-          "publisher": "Hinge Health (physical therapists)",
-          "quote": "Keep your neck relaxed, your chin tucked, and your abs engaged so you don’t arch your back over the roller.",
-          "status": "Verified",
           "checkedOn": "2026-12-03"
         },
         {
@@ -1495,22 +1483,9 @@
         {
           "text": "You have to feel the muscle belly.",
           "kind": "physio"
-        },
-        {
-          "text": "Build the squeeze slowly, then hold.",
-          "kind": "researched"
         }
       ],
-      "cueSources": [
-        {
-          "cue": "Build the squeeze slowly, then hold.",
-          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
-          "publisher": "Hinge Health (physical therapists)",
-          "quote": "Slowly increase the pressure of your leg against the pillow, holding for a few seconds.",
-          "status": "Verified",
-          "checkedOn": "2026-12-03"
-        }
-      ],
+      "cueSources": [],
       "video": {
         "url": "https://www.youtube.com/watch?v=3mq9hqHeatE",
         "title": "Adductor Band Supine",
@@ -1629,7 +1604,7 @@
           "kind": "researched"
         },
         {
-          "text": "Limit the lift if your back starts to roll.",
+          "text": "To make it easier, don't lift the knee as high.",
           "kind": "researched"
         }
       ],
@@ -1651,7 +1626,7 @@
           "checkedOn": "2026-12-03"
         },
         {
-          "cue": "Limit the lift if your back starts to roll.",
+          "cue": "To make it easier, don't lift the knee as high.",
           "url": "https://www.hingehealth.com/resources/articles/clamshell/",
           "publisher": "Hinge Health (physical therapists)",
           "quote": "Limit how far you lift your top knee toward the ceiling.",
@@ -2464,10 +2439,6 @@
         {
           "text": "Go slowly and stay in control.",
           "kind": "researched"
-        },
-        {
-          "text": "Keep your hips level — don't let them tilt.",
-          "kind": "researched"
         }
       ],
       "cueSources": [
@@ -2484,14 +2455,6 @@
           "url": "https://www.hingehealth.com/resources/articles/lunge/",
           "publisher": "Hinge Health (physical therapists)",
           "quote": "Perform the lunge more slowly, focusing on controlled movements.",
-          "status": "Verified",
-          "checkedOn": "2026-12-03"
-        },
-        {
-          "cue": "Keep your hips level — don't let them tilt.",
-          "url": "https://www.hingehealth.com/resources/articles/gluteus-medius-exercises/",
-          "publisher": "Hinge Health (physical therapists)",
-          "quote": "Focus on keeping your hips from tilting as you stand on one leg to really target your gluteus medius",
           "status": "Verified",
           "checkedOn": "2026-12-03"
         }
@@ -2660,10 +2623,6 @@
         {
           "text": "Keep your weight on the foot on the step.",
           "kind": "researched"
-        },
-        {
-          "text": "Lower slowly until just the heel touches.",
-          "kind": "researched"
         }
       ],
       "cueSources": [
@@ -2680,14 +2639,6 @@
           "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
           "publisher": "UMass Memorial Health library",
           "quote": "Keep your weight on the foot that’s on the block—don’t push off from the floor.",
-          "status": "Verified",
-          "checkedOn": "2026-12-03"
-        },
-        {
-          "cue": "Lower slowly until just the heel touches.",
-          "url": "https://www.ummhealth.org/health-library/leg-and-knee-exercises-lateral-step-downs",
-          "publisher": "UMass Memorial Health library",
-          "quote": "Then slowly lower the foot until only the heel touches the floor.",
           "status": "Verified",
           "checkedOn": "2026-12-03"
         }
